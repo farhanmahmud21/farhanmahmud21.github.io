@@ -34,8 +34,19 @@ class Typewriter {
 }
 document.addEventListener('DOMContentLoaded', () => {
     const el = document.getElementById('typewriter');
-    if (el) new Typewriter(el, ['Flutter Developer', 'Mobile App Developer', 'UI/UX Enthusiast', 'Hackathon Champion', 'Problem Solver']);
+    if (el) new Typewriter(el, ['App Developer', 'Flutter Developer', 'Mobile App Developer', 'AI Enthusiast', 'Hackathon Champion']);
 });
+
+// ===== Hero Avatar Fallback =====
+const heroAvatarImage = document.querySelector('.hero-avatar img');
+const heroAvatarWrapper = document.querySelector('.hero-avatar');
+if (heroAvatarImage && heroAvatarWrapper) {
+    const useFallback = () => heroAvatarWrapper.classList.add('has-fallback');
+    heroAvatarImage.addEventListener('error', useFallback);
+    if (heroAvatarImage.complete && heroAvatarImage.naturalWidth === 0) {
+        useFallback();
+    }
+}
 
 // ===== Navbar =====
 const navbar = document.getElementById('navbar');
