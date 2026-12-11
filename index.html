@@ -1,478 +1,502 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Farhan Mahmud | App Developer</title>
-    <meta name="description" content="Farhan Mahmud is an App Developer building polished Flutter products, modern mobile experiences, and scalable digital solutions.">
-    <meta name="theme-color" content="#06060a">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farhan Mahmud Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Farhan Mahmud, a Flutter app developer in Dhaka who builds mobile apps, web apps, POS and ERP software. His portrait is drawn from scrolling Dart code with a lens that reveals the photo, and the whole page runs as a build: a pinned progress bar moves through dependencies, compiling, assets, tests, linking and deploy as you scroll; a project player boots each app on a device with hot reload. Black, warm white and red, like a terminal.">
+<meta name="description" content="Farhan Mahmud is a Flutter app developer in Dhaka building mobile apps, web apps, POS systems and ERP software.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a developer's site that is itself a piece of engineering; bold, exact, fun to poke at
+   IDEA the page is a release build of Farhan: every section is a build stage, a pinned bar compiles as you scroll
+   PICTURE his portrait drawn from scrolling Dart source, with a lens that decompiles it into the real photo
+   COLOUR one visual world: black #0b0b0c, warm white #f3efe7, signal red #ff4433, pass green #5fd38a
+   TYPE Inter Tight 800 for the name and stage titles, JetBrains Mono for logs and labels, Inter for reading text
+   LAYOUT hero: name and pitch left, code portrait right at full height; stages as wide bands; phone: name, portrait, pitch */
+:root{color-scheme:dark;--bg:#0b0b0c;--pan:#141416;--pan2:#1a1a1d;--line:#2a2a2f;--fg:#f3efe7;--mute:#9d998f;--red:#ff4433;--ok:#5fd38a;--ty:#7cc4ff;--st:#b9e28c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.mono,code,kbd,pre{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+h1,h2,h3{margin:0;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h3{font-weight:700;font-size:22px;letter-spacing:-.015em;line-height:1.2}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}button,input,textarea{font:inherit;color:inherit}
+.band{padding:clamp(64px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.r{color:var(--red)}.g{color:var(--ok)}.m{color:var(--mute)}.ty{color:var(--ty)}.st{color:var(--st)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <div id="loader"><div class="loader-content"><div class="loader-spinner"></div><p>Loading...</p></div></div>
-    <nav id="navbar"><div class="nav-container">
-        <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>FM<span class="logo-bracket">/&gt;</span></a>
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home" class="nav-link active">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#education" class="nav-link">Education</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    </div></nav>
-    <section id="home" class="hero">
-        <div class="hero-bg-shapes"><div class="shape shape-1"></div><div class="shape shape-2"></div><div class="shape shape-3"></div></div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge"><span class="badge-dot"></span>App Developer at PulseTech Ltd</div>
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Farhan Mahmud</span></h1>
-                <h2 class="hero-subtitle">App Developer focused on polished Flutter products, product delivery, and scalable mobile experiences.</h2>
-                <p class="hero-description">I build polished mobile products with Flutter, clean architecture, and API-first thinking. Currently shaping user-focused app experiences at PulseTech Ltd, with a track record that includes award-winning innovation and production-ready delivery.</p>
-                <div class="hero-company-note"><i class="fas fa-bolt"></i><span>Currently working as an App Developer at <a href="https://pulsetechltd.com/" target="_blank" rel="noopener noreferrer">PulseTech Ltd</a></span></div>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
-                    <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="hero-stat"><strong>3+</strong><span>Companies</span></div>
-                    <div class="hero-stat"><strong>8+</strong><span>Projects</span></div>
-                    <div class="hero-stat"><strong>1</strong><span>Hackathon Title</span></div>
-                </div>
-                <div class="hero-socials">
-                    <a href="https://github.com/farhanmahmud21" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/farhan-mahmud2001" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:mahmudkhanfarhan2001@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    <a href="tel:+8801856406497" class="social-link" aria-label="Phone"><i class="fas fa-phone"></i></a>
-                </div>
-            </div>
-            <div class="hero-visual"><div class="hero-image-wrapper">
-                <div class="hero-avatar">
-                    <img src="my photo.jpg" alt="Farhan Mahmud">
-                    <div class="hero-avatar-fallback"><span>FM</span><small>App Developer</small></div>
-                </div>
-                <div class="hero-orbit">
-                    <div class="orbit-item orbit-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"></div>
-                    <div class="orbit-item orbit-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase"></div>
-                    <div class="orbit-item orbit-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart"></div>
-                    <div class="orbit-item orbit-4"><i class="fab fa-git-alt" style="color:#F05032"></i></div>
-                    <div class="orbit-item orbit-5"><i class="fab fa-github" style="color:#e2e8f0"></i></div>
-                    <div class="orbit-item orbit-6"><i class="fas fa-code" style="color:#06b6d4"></i></div>
-                </div>
-            </div></div>
-        </div>
-        <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div><span>Scroll Down</span></div>
-    </section>
-    <section id="about" class="section about"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;about&gt;</span><h2 class="section-title">About <span class="highlight">Me</span></h2><p class="section-subtitle">Get to know me better</p></div>
-        <div class="about-grid">
-            <div class="about-content">
-                <p class="about-text">I'm a dedicated <strong>Flutter Developer</strong> with a strong foundation in Computer Science from <strong>Daffodil International University</strong>. I specialize in building cross-platform mobile applications that are both visually appealing and highly performant.</p>
-                <p class="about-text">With experience in developing real-world applications including marketplace platforms, e-commerce solutions, and Learning Management Systems, I bring a comprehensive approach to mobile development. I'm passionate about clean architecture, efficient state management, and seamless API integrations.</p>
-                <p class="about-text">I was honored to be the <strong>Champion</strong> of the <strong>MillionX Bangladesh National AI Innovation Hackathon 2025</strong> in the EdTech category, which reflects my commitment to leveraging technology for meaningful impact.</p>
-                <div class="about-stats">
-                    <div class="stat-card"><span class="stat-number" data-count="1">0</span><span class="stat-plus">+</span><span class="stat-label">Year Experience</span></div>
-                    <div class="stat-card"><span class="stat-number" data-count="8">0</span><span class="stat-plus">+</span><span class="stat-label">Projects Built</span></div>
-                    <div class="stat-card"><span class="stat-number" data-count="2">0</span><span class="stat-label">Companies</span></div>
-                    <div class="stat-card trophy-card"><i class="fas fa-trophy"></i><span class="stat-label">Hackathon Champion</span></div>
-                </div>
-            </div>
-            <div class="about-info"><div class="info-card">
-                <div class="info-item"><i class="fas fa-user"></i><div><span class="info-label">Name</span><span class="info-value">Farhan Mahmud</span></div></div>
-                <div class="info-item"><i class="fas fa-envelope"></i><div><span class="info-label">Email</span><span class="info-value">mahmudkhanfarhan2001@gmail.com</span></div></div>
-                <div class="info-item"><i class="fas fa-phone"></i><div><span class="info-label">Phone</span><span class="info-value">+880 1856 406497</span></div></div>
-                <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><span class="info-label">Location</span><span class="info-value">Dhaka, Bangladesh</span></div></div>
-                <div class="info-item"><i class="fas fa-graduation-cap"></i><div><span class="info-label">Degree</span><span class="info-value">B.Sc. in CSE (CGPA: 3.5/4.0)</span></div></div>
-                <a href="mailto:mahmudkhanfarhan2001@gmail.com" class="btn btn-primary btn-block"><i class="fas fa-download"></i> Get In Touch</a>
-            </div></div>
-        </div>
-    </div></section>
-    <section id="skills" class="section skills"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;skills&gt;</span><h2 class="section-title">Technical <span class="highlight">Skills</span></h2><p class="section-subtitle">Technologies I work with</p></div>
-        <div class="skills-grid">
-            <div class="skill-category"><h3 class="skill-category-title"><i class="fas fa-code"></i> Languages</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart"> Dart</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> Python</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> Java</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"> C</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"> HTML</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"> CSS</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"> JavaScript</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"> PHP</span>
-                </div>
-            </div>
-            <div class="skill-category"><h3 class="skill-category-title"><i class="fas fa-tools"></i> Frameworks & Tools</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"> Flutter</span>
-                    <span class="skill-tag"><i class="fas fa-layer-group" style="color:#7B1FA2"></i> GetX</span>
-                    <span class="skill-tag"><i class="fas fa-sitemap" style="color:#FF7043"></i> Provider</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase"> Firebase</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"> Node.js</span>
-                    <span class="skill-tag"><img class="skill-icon-invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="16" height="16" decoding="async"> Express</span>
-                    <span class="skill-tag"><i class="fas fa-plug" style="color:#43A047"></i> REST APIs</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"> Git</span>
-                    <span class="skill-tag"><i class="fab fa-github skill-icon-fa-github" aria-hidden="true"></i> GitHub</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio"> Android Studio</span>
-                    <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"> VS Code</span>
-                    <span class="skill-tag"><i class="fas fa-robot" style="color:#FF6D00"></i> n8n</span>
-                    <span class="skill-tag"><i class="fas fa-paper-plane" style="color:#FF6C37"></i> Postman</span>
-                </div>
-            </div>
-            <div class="skill-category"><h3 class="skill-category-title"><i class="fas fa-brain"></i> Concepts</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag"><i class="fas fa-cubes" style="color:#5C6BC0"></i> MVC Architecture</span>
-                    <span class="skill-tag"><i class="fas fa-sync-alt" style="color:#26A69A"></i> Agile</span>
-                    <span class="skill-tag"><i class="fas fa-project-diagram" style="color:#AB47BC"></i> State Management</span>
-                    <span class="skill-tag"><i class="fas fa-object-group" style="color:#42A5F5"></i> OOP</span>
-                    <span class="skill-tag"><i class="fas fa-database" style="color:#EF5350"></i> Data Structures</span>
-                </div>
-            </div>
-        </div>
-    </div></section>
-    <section id="experience" class="section experience"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;experience&gt;</span><h2 class="section-title">Work <span class="highlight">Experience</span></h2><p class="section-subtitle">My professional journey</p></div>
-        <div class="timeline">
-            <div class="timeline-item"><div class="timeline-marker current"><i class="fas fa-briefcase"></i></div>
-                <div class="timeline-content">
-                    <div class="timeline-badge">Current</div>
-                    <h3 class="timeline-title">App Developer</h3>
-                    <h4 class="timeline-company"><i class="fas fa-building"></i> <a href="https://pulsetechltd.com/" target="_blank" rel="noopener noreferrer">PulseTech Ltd</a></h4>
-                    <p class="timeline-period"><i class="fas fa-calendar-alt"></i> Jun 2026 - Present <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</span></p>
-                    <ul class="timeline-details">
-                        <li>Building and refining customer-facing mobile app features with a strong focus on polish, usability, and performance</li>
-                        <li>Partnering with product and backend teams to ship reliable Flutter experiences from concept to release</li>
-                        <li>Integrating APIs, improving app architecture, and keeping delivery aligned with production standards</li>
-                        <li>Maintaining reusable code structures that support fast iteration and long-term scalability</li>
-                    </ul>
-                    <div class="timeline-tags"><span>Flutter</span><span>Mobile App</span><span>API Integration</span><span>Product Delivery</span></div>
-                </div>
-            </div>
-            <div class="timeline-item"><div class="timeline-marker"><i class="fas fa-briefcase"></i></div>
-                <div class="timeline-content">
-                    <h3 class="timeline-title">Flutter Developer</h3>
-                    <h4 class="timeline-company"><i class="fas fa-building"></i> Ovipray</h4>
-                    <p class="timeline-period"><i class="fas fa-calendar-alt"></i> Jan 2026 - Jun 2026 <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Remote, Dhaka</span></p>
-                    <ul class="timeline-details">
-                        <li>Developing a Learning Management System (LMS) mobile app using Flutter with REST API integration</li>
-                        <li>Implementing course listing, enrollment, and video lesson modules with dynamic backend data</li>
-                        <li>Integrating RESTful APIs to fetch and manage course content in real time</li>
-                        <li>Applying structured state management to ensure scalable and maintainable code</li>
-                    </ul>
-                    <div class="timeline-tags"><span>Flutter</span><span>REST API</span><span>LMS</span><span>State Management</span></div>
-                </div>
-            </div>
-            <div class="timeline-item"><div class="timeline-marker"><i class="fas fa-briefcase"></i></div>
-                <div class="timeline-content">
-                    <h3 class="timeline-title">Flutter Developer</h3>
-                    <h4 class="timeline-company"><i class="fas fa-building"></i> Arklab Ai</h4>
-                    <p class="timeline-period"><i class="fas fa-calendar-alt"></i> July 2025 - Dec 2025 (6 months contract) <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Remote, Dhaka</span></p>
-                    <ul class="timeline-details">
-                        <li>Developed a marketplace mobile application where users can list goods or services and customers can browse and purchase them</li>
-                        <li>Implemented product/service listing, detailed view pages, and user profile management</li>
-                        <li>Integrated payment gateway to enable secure transactions between buyers and sellers</li>
-                        <li>Applied structured state management to maintain scalable and maintainable code</li>
-                    </ul>
-                    <div class="timeline-tags"><span>Flutter</span><span>Marketplace</span><span>Payment Gateway</span><span>State Management</span></div>
-                </div>
-            </div>
-        </div>
-    </div></section>
-    <section id="projects" class="section projects"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;projects&gt;</span><h2 class="section-title">Featured <span class="highlight">Projects</span></h2><p class="section-subtitle">Things I've built</p></div>
-        <div class="project-filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="flutter">Flutter</button>
-            <button class="filter-btn" data-filter="api">REST API</button>
-            <button class="filter-btn" data-filter="express">Express.js</button>
-            <button class="filter-btn" data-filter="firebase">Firebase</button>
-        </div>
-        <div class="projects-grid">
-            <div class="project-card featured-project" data-category="flutter api">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="lmsCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="images/ovipray/photo_1_2026-04-01_16-38-33.jpg" alt="Ovipray LMS screen"></div>
-                            <div class="carousel-slide"><img src="images/ovipray/photo_2_2026-04-01_16-38-33.jpg" alt="Ovipray LMS screen"></div>
-                            <div class="carousel-slide"><img src="images/ovipray/photo_3_2026-04-01_16-38-33.jpg" alt="Ovipray LMS screen"></div>
-                            <div class="carousel-slide"><img src="images/ovipray/photo_4_2026-04-01_16-38-33.jpg" alt="Ovipray LMS screen"></div>
-                            <div class="carousel-slide"><img src="images/ovipray/photo_5_2026-04-01_16-38-33.jpg" alt="Ovipray LMS screen"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('lmsCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('lmsCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="lmsDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-featured-badge"><i class="fas fa-star"></i> Featured Project</div>
-                    <h3 class="project-title">Ovipray LMS</h3>
-                    <p class="project-description">A comprehensive Learning Management System mobile app built with Flutter and REST API integration. Features course listing, enrollment, video lesson modules with dynamic backend data, and structured state management for scalable code.</p>
-                    <div class="project-tech"><span>Flutter</span><span>REST API</span><span>GetX</span><span>LMS</span><span>Video Player</span></div>
-                    <div class="project-actions"><span class="private-badge"><i class="fas fa-lock"></i> Private Project</span></div>
-                </div>
-            </div>
-            <div class="project-card featured-project" data-category="flutter firebase">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="ilynkCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="images/ilynk/photo_1_2026-04-01_16-38-56.jpg" alt="ILYNK Onboarding"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_3_2026-04-01_16-38-56.jpg" alt="ILYNK Login Dark"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_4_2026-04-01_16-38-56.jpg" alt="ILYNK Login Light"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_5_2026-04-01_16-38-56.jpg" alt="ILYNK Home"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_6_2026-04-01_16-38-56.jpg" alt="ILYNK Marketplace"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_7_2026-04-01_16-38-56.jpg" alt="ILYNK Categories"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_8_2026-04-01_16-38-56.jpg" alt="ILYNK Profile"></div>
-                            <div class="carousel-slide"><img src="images/ilynk/photo_9_2026-04-01_16-38-56.jpg" alt="ILYNK Features"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('ilynkCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('ilynkCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="ilynkDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-featured-badge"><i class="fas fa-star"></i> Featured Project</div>
-                    <h3 class="project-title">ILYNK</h3>
-                    <p class="project-description">Developed a full-featured dual-role marketplace connecting service providers and product sellers with clients. Implemented secure user authentication and integrated Stripe API (Connect) for secure transactions, automated commissions, and real-time payouts. Built and deployed Firebase Cloud Functions to handle complex server-side logic and utilized GetX for efficient state management.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Stripe API</span><span>GetX</span><span>Cloud Functions</span></div>
-                    <div class="project-actions"><span class="private-badge"><i class="fas fa-lock"></i> Private Project</span></div>
-                </div>
-            </div>
-            <div class="project-card featured-project" data-category="flutter firebase">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="hospitalCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-2.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-1.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-3.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-4.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-5.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-6.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-7.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-8.png" alt="Hospital Management"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/hospital_management/main/image-9.png" alt="Hospital Management"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('hospitalCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('hospitalCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="hospitalDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-featured-badge"><i class="fas fa-star"></i> Featured Project</div>
-                    <h3 class="project-title">Hospital Management</h3>
-                    <p class="project-description">A Flutter app for patients to sign in, browse doctors by specialty, book appointments, track medicines and lab test schedules, and chat with an AI health assistant for general wellness questions (not a substitute for professional care). Built with Firebase (Auth, Firestore, Storage) for synced data across devices, Provider for state management, and the Gemini API via HTTP with secrets loaded through flutter_dotenv.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Provider</span><span>Gemini API</span><span>Firestore</span><span>Google Sign-In</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/hospital_management" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter api express">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="postfeedCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/postfeed_app/main/app%20frontend/postfeed/image.png" alt="PostFeed Feed Screen"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/postfeed_app/main/app%20frontend/postfeed/image-1.png" alt="PostFeed Create Post"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/postfeed_app/main/app%20frontend/postfeed/image-2.png" alt="PostFeed Settings"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/postfeed_app/main/app%20frontend/postfeed/image-3.png" alt="PostFeed Dark Mode"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('postfeedCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('postfeedCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="postfeedDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">PostFeed App</h3>
-                    <p class="project-description">A full-stack social post feed application with Flutter frontend and Node.js/Express backend. Features image uploading via ImageKit cloud storage, CRUD operations for posts, dark/light theme toggle with persistence, and a clean card-based feed UI with pull-to-refresh. Backend uses MongoDB for data persistence with RESTful API endpoints.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST API</span><span>ImageKit</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/postfeed_app" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter api">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="craftyCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="images/craftybay/Attached_image.png" alt="CraftyBay Splash"></div>
-                            <div class="carousel-slide"><img src="images/craftybay/2.png" alt="CraftyBay Home"></div>
-                            <div class="carousel-slide"><img src="images/craftybay/3.png" alt="CraftyBay Cart"></div>
-                            <div class="carousel-slide"><img src="images/craftybay/4.png" alt="CraftyBay Categories"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('craftyCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('craftyCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="craftyDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">CraftyBay</h3>
-                    <p class="project-description">Engineered a comprehensive e-commerce application featuring product categorization, cart management, and a secure checkout process. Implemented a robust state management system using GetX to handle dynamic product data, user profiles, and cart states efficiently. Integrated RESTful APIs to fetch real-time product listings and slider content, ensuring a seamless and responsive shopping experience.</p>
-                    <div class="project-tech"><span>Flutter</span><span>REST API</span><span>GetX</span><span>SharedPreference</span><span>Logger</span><span>Http</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/craftybay" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="taskCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image.png" alt="Task Manager 1"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image-1.png" alt="Task Manager 2"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image-2.png" alt="Task Manager 3"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image-3.png" alt="Task Manager 4"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image-4.png" alt="Task Manager 5"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/task_management_demo/main/image-5.png" alt="Task Manager 6"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('taskCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('taskCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="taskDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Task Management App</h3>
-                    <p class="project-description">A Flutter-based task management application with features for creating, organizing, and tracking tasks. Clean UI with efficient state management.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Dart</span><span>State Management</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/task_management_demo" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter">
-                <div class="project-image">
-                    <div class="project-screenshots"><img src="https://raw.githubusercontent.com/farhanmahmud21/water_tracker_app/main/image.png" alt="Water Tracker App" onerror="this.parentElement.innerHTML='<div class=project-placeholder><i class=fas fa-tint></i><span>Water Tracker</span></div>'"></div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Water Tracker App</h3>
-                    <p class="project-description">A health-focused Flutter application to help users track their daily water intake with visual progress indicators and reminders.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Local Storage</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/water_tracker_app" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="todoCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/todo_app-hive-/main/image.png" alt="Todo App 1"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/todo_app-hive-/main/image-1.png" alt="Todo App 2"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('todoCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('todoCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="todoDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Todo App (Hive)</h3>
-                    <p class="project-description">A Flutter todo application using Hive local database for offline data persistence. Features task creation, completion tracking, and a clean Material Design UI with smooth animations.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Hive</span><span>Local Database</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/todo_app-hive-" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="bmiCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/bmi_calculator/main/image.png" alt="BMI Calculator 1"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/bmi_calculator/main/image-1.png" alt="BMI Calculator 2"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('bmiCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('bmiCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="bmiDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">BMI Calculator</h3>
-                    <p class="project-description">A clean and intuitive BMI calculator app built with Flutter. Calculates Body Mass Index with visual health category indicators and recommendations.</p>
-                    <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Material Design</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/bmi_calculator" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-            <div class="project-card" data-category="flutter api">
-                <div class="project-image carousel-container">
-                    <div class="phone-carousel" id="weatherCarousel">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/weather_app/main/image.png" alt="Weather App 1"></div>
-                            <div class="carousel-slide"><img src="https://raw.githubusercontent.com/farhanmahmud21/weather_app/main/image-1.png" alt="Weather App 2"></div>
-                        </div>
-                        <button class="carousel-btn carousel-prev" onclick="moveCarousel('weatherCarousel', -1)"><i class="fas fa-chevron-left"></i></button>
-                        <button class="carousel-btn carousel-next" onclick="moveCarousel('weatherCarousel', 1)"><i class="fas fa-chevron-right"></i></button>
-                        <div class="carousel-dots" id="weatherDots"></div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Weather App</h3>
-                    <p class="project-description">Real-time weather application that fetches current weather data using REST APIs. Features location-based forecasts with a beautiful, dynamic UI.</p>
-                    <div class="project-tech"><span>Flutter</span><span>REST API</span><span>Dart</span><span>Geolocation</span></div>
-                    <div class="project-actions"><a href="https://github.com/farhanmahmud21/weather_app" target="_blank" class="github-btn"><i class="fab fa-github"></i> View Code</a></div>
-                </div>
-            </div>
-        </div>
-    </div></section>
-    <section id="education" class="section education"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;education&gt;</span><h2 class="section-title">Education & <span class="highlight">Achievements</span></h2><p class="section-subtitle">My academic background</p></div>
-        <div class="education-grid">
-            <div class="edu-card">
-                <div class="edu-icon"><i class="fas fa-university"></i></div>
-                <div class="edu-content">
-                    <h3>B.Sc. in Computer Science & Engineering</h3>
-                    <h4><i class="fas fa-building-columns"></i> Daffodil International University</h4>
-                    <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
-                    <p class="edu-date"><i class="fas fa-calendar"></i> Graduated: Jan 2026</p>
-                    <p class="edu-gpa"><i class="fas fa-star"></i> CGPA: 3.5 / 4.00</p>
-                    <div class="edu-courses"><h5>Relevant Coursework:</h5>
-                        <div class="course-tags">
-                            <span>Data Structures & Algorithms</span><span>Objects & Design</span><span>Computer Architecture</span>
-                            <span>Data Science</span><span>Machine Learning</span><span>Artificial Intelligence</span>
-                            <span>OOP</span><span>Statistics</span><span>Compiler Design</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="achievement-card">
-                <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
-                <div class="achievement-content">
-                    <div class="achievement-badge">Champion</div>
-                    <h3>MillionX Bangladesh</h3>
-                    <h4>National AI Innovation Hackathon 2025</h4>
-                    <p class="achievement-category"><i class="fas fa-award"></i> EdTech Category Winner</p>
-                    <p class="achievement-description">Won the national-level AI hackathon competing against top teams across Bangladesh, demonstrating innovative solutions in the Education Technology space.</p>
-                </div>
-            </div>
-        </div>
-    </div></section>
-    <section id="contact" class="section contact"><div class="container">
-        <div class="section-header"><span class="section-tag">&lt;contact&gt;</span><h2 class="section-title">Get In <span class="highlight">Touch</span></h2><p class="section-subtitle">Let's build something amazing together</p></div>
-        <div class="contact-grid">
-            <div class="contact-info-section">
-                <p class="contact-intro">I'm currently open to new opportunities and collaborations. Whether you have a project in mind, a question, or just want to say hello, feel free to reach out!</p>
-                <div class="contact-cards">
-                    <a href="mailto:mahmudkhanfarhan2001@gmail.com" class="contact-card"><div class="contact-card-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>mahmudkhanfarhan2001@gmail.com</p></div></a>
-                    <a href="tel:+8801856406497" class="contact-card"><div class="contact-card-icon"><i class="fas fa-phone"></i></div><div><h4>Phone</h4><p>+880 1856 406497</p></div></a>
-                    <a href="https://www.linkedin.com/in/farhan-mahmud2001" target="_blank" class="contact-card"><div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div><div><h4>LinkedIn</h4><p>farhan-mahmud2001</p></div></a>
-                    <a href="https://github.com/farhanmahmud21" target="_blank" class="contact-card"><div class="contact-card-icon"><i class="fab fa-github"></i></div><div><h4>GitHub</h4><p>farhanmahmud21</p></div></a>
-                </div>
-            </div>
-            <div class="contact-form-section">
-                <form class="contact-form" id="contactForm" action="https://formspree.io/f/yourformid" method="POST">
-                    <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
-                    <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
-                    <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Inquiry"></div>
-                    <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea></div>
-                    <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-paper-plane"></i> Send Message</button>
-                </form>
-            </div>
-        </div>
-    </div></section>
-    <footer class="footer"><div class="container"><div class="footer-content">
-        <div class="footer-logo"><span class="logo-bracket">&lt;</span>FM<span class="logo-bracket">/&gt;</span></div>
-        <p class="footer-text">Crafting beautiful mobile experiences with Flutter</p>
-        <div class="footer-socials">
-            <a href="https://github.com/farhanmahmud21" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/farhan-mahmud2001" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:mahmudkhanfarhan2001@gmail.com"><i class="fas fa-envelope"></i></a>
-        </div>
-        <div class="footer-divider"></div>
-        <p class="footer-copyright">&copy; 2026 Farhan Mahmud. All rights reserved. | Built with <i class="fas fa-heart" style="color: #ef4444"></i></p>
-    </div></div></footer>
-    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="js/script.js"></script>
+
+<style>
+.bar{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bi{display:flex;align-items:center;gap:16px;height:58px;padding:0 max(5vw,16px);font:13px/1 "JetBrains Mono",monospace}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;white-space:nowrap}
+.brand i{display:grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--red);color:#fff;font-style:normal;font-size:12px}
+.cmd{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmd b{color:var(--fg);font-weight:500}
+.stages{display:flex;gap:2px;margin-left:auto}
+.stages a{padding:8px 9px;border-radius:6px;color:var(--mute);text-decoration:none;white-space:nowrap}
+.stages a.done{color:var(--ok)}.stages a.on{color:var(--fg);background:var(--pan2)}
+.pct{width:46px;text-align:right;color:var(--fg);font-weight:700}
+.hire{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:8px;background:var(--red);color:#fff;font:600 13px/1 Inter,sans-serif;text-decoration:none;white-space:nowrap}
+.cvb{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid var(--line);border-radius:8px;color:var(--fg);font:600 13px/1 Inter,sans-serif;text-decoration:none;white-space:nowrap}.cvb:hover{border-color:var(--fg)}
+.prog{height:3px;background:var(--line)}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),#ff8a3d);transition:width .15s linear}
+@media(max-width:1180px){.stages{display:none}.cmd{margin-right:auto}}
+@media(max-width:560px){.cmd{display:none}.brand{margin-right:auto}.pct{display:none}}
+</style>
+<header class="bar"><div class="bi">
+  <a class="brand" href="#top"><i>FM</i>farhan</a>
+  <span class="cmd">$ <b>flutter build farhan --release</b> <span id="stg">· resolving</span></span>
+  <nav class="stages" id="stages" aria-label="Build stages"><a href="#deps">deps</a><a href="#compile">compile</a><a href="#assets">assets</a><a href="#tests">tests</a><a href="#link">link</a><a href="#deploy">deploy</a></nav>
+  <span class="pct" id="pct">0%</span>
+  <a class="cvb" href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CV</span></a><a class="hire" href="#deploy">Hire me</a>
+</div><div class="prog"><i id="prog"></i></div></header>
+
+<style>
+.hero{position:relative;display:flex;align-items:center;min-height:calc(100svh - 61px);padding:clamp(40px,6vw,80px) max(5vw,16px);overflow:hidden}
+.pt{position:absolute;top:0;bottom:0;right:0;width:min(64vw,1000px);margin:0;cursor:crosshair;touch-action:pan-y;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%),linear-gradient(0deg,transparent 0,#000 16%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 32%),linear-gradient(0deg,transparent 0,#000 16%);mask-composite:intersect}
+.pt canvas{position:absolute;inset:0;width:100%;height:100%}
+.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:0}
+.pt.fallback img{opacity:.9}
+.hc{position:relative;z-index:2;width:100%;max-width:1300px;margin:0 auto;pointer-events:none}
+.hc>div{max-width:min(640px,50vw);pointer-events:auto}
+.boot{font:13px/1.8 "JetBrains Mono",monospace;color:var(--mute);margin-bottom:22px}
+.boot b{color:var(--ok);font-weight:500}
+.name{font-size:clamp(64px,10.5vw,168px);line-height:.84;letter-spacing:-.06em;text-shadow:0 0 40px #0b0b0c}
+.name span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+.pitch{margin-top:26px;max-width:30ch;font:600 clamp(21px,2.3vw,28px)/1.3 "Inter Tight",sans-serif}
+.pitch em{font-style:normal;color:var(--red)}
+.lede{margin-top:14px;max-width:52ch;color:var(--mute);font-size:17px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border:1px solid var(--line);border-radius:10px;background:rgba(20,20,22,.8);color:var(--fg);font:600 14px/1 "JetBrains Mono",monospace;text-decoration:none;cursor:pointer;white-space:nowrap;transition:translate .15s,border-color .15s}
+.btn:hover{translate:0 -2px;border-color:var(--fg)}.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font:13px/1.5 "JetBrains Mono",monospace;color:var(--mute)}
+.facts b{color:var(--fg);font-weight:700}
+.hint{position:absolute;right:max(5vw,16px);bottom:26px;z-index:3;font:12.5px/1.4 "JetBrains Mono",monospace;color:var(--mute);pointer-events:none}
+.hint b{color:var(--fg);font-weight:500}
+@media(max-width:900px){.hero{align-items:flex-end;min-height:auto;padding-top:min(66svh,560px)}.pt{left:0;width:100%;bottom:auto;height:min(74svh,640px);-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 38%);mask-image:linear-gradient(0deg,transparent 0,#000 38%)}.hc>div{max-width:none}.hint{top:14px;bottom:auto;right:14px}}
+</style>
+<section class="hero" id="top">
+  <figure class="pt" id="pt"><img src="img/me.webp" alt="Portrait of Farhan Mahmud" width="800" height="1000" id="ptimg"><canvas id="cv" aria-hidden="true"></canvas></figure>
+  <p class="hint"><b>portrait.dart</b> · hover to decompile</p>
+  <div class="hc"><div>
+    <p class="boot">› Launching lib/main.dart in release mode...<br><b>✓</b> Built in Dhaka, Bangladesh</p>
+    <h1 class="name">Farhan<span>Mahmud</span></h1>
+    <p class="pitch">I turn ideas into <em>apps people use</em> and systems businesses run on.</p>
+    <p class="lede">Flutter and full-stack developer. Mobile apps, web apps, POS and ERP software, designed, built and shipped by one person. By day, App Developer at PulseTech Ltd on the MedBox app suite and MediPOS.</p>
+    <div class="ctas"><a class="btn red" href="#deploy">./start-a-project</a><a class="btn" href="#assets">▶ run my projects</a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> download cv.pdf</a></div>
+    <p class="facts"><span><b>3</b> companies shipped for</span><span><b>15+</b> apps and systems</span><span><b>MillionX 2025</b> EdTech champion</span></p>
+  </div></div>
+</section>
+
+<style>
+.stage-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.log{font:13px/1.85 "JetBrains Mono",monospace;color:var(--mute);margin-bottom:14px}
+.log b{color:var(--ok);font-weight:500}
+.stage-h h2{font-size:clamp(38px,5.4vw,72px)}
+.stage-h .lede{margin:0}
+@media(max-width:820px){.stage-h{grid-template-columns:1fr}}
+.deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--line)}
+.dg{padding:22px;background:var(--pan)}
+.dg h3{font:700 14px/1.4 "JetBrains Mono",monospace;color:var(--ty);margin-bottom:12px}
+.pk{display:flex;flex-wrap:wrap;gap:6px}
+.pk span{padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font:13px/1.4 "JetBrains Mono",monospace;white-space:nowrap;transition:border-color .15s,color .15s}
+.pk span::before{content:"+ ";color:var(--ok)}
+.pk span:hover{border-color:var(--red);color:var(--red)}
+.pk span.home{border-color:var(--red)}
+@media(max-width:960px){.deps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.deps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="deps" data-stage="resolving dependencies"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[1/6] Resolving dependencies...<br><b>✓</b> 45 packages resolved, 0 conflicts</p><h2>The stack</h2></div><p class="lede">Flutter and Dart are home, marked in red. The rest is there when a project needs a web side, a backend, a database or a payment flow.</p></div>
+  <div class="deps">
+    <div class="dg"><h3>mobile:</h3><p class="pk"><span class="home">Flutter</span><span class="home">Dart</span><span>GetX</span><span>Provider</span><span>Riverpod</span><span>Firebase</span><span>Cloud Functions</span></p></div>
+    <div class="dg"><h3>web:</h3><p class="pk"><span>Node.js</span><span>Express</span><span>React</span><span>TypeScript</span><span>JavaScript</span><span>Three.js</span><span>Vite</span><span>Tailwind CSS</span></p></div>
+    <div class="dg"><h3>data_and_apis:</h3><p class="pk"><span>Firestore</span><span>SQLite</span><span>MongoDB</span><span>Turso</span><span>REST APIs</span><span>Stripe Connect</span><span>Gemini API</span><span>JWT</span></p></div>
+    <div class="dg"><h3>architecture:</h3><p class="pk"><span>Clean Architecture</span><span>MVVM</span><span>MVC</span><span>State management</span><span>OOP</span><span>RBAC</span></p></div>
+    <div class="dg"><h3>tools:</h3><p class="pk"><span>Git</span><span>Postman</span><span>Android Studio</span><span>VS Code</span><span>Play Console</span><span>Vercel</span><span>n8n</span><span>Python</span></p></div>
+    <div class="dg"><h3>ai_assisted:</h3><p class="pk"><span>Claude Code</span><span>Codex</span><span>Antigravity</span><span>Figma handoff</span><span>Agile</span></p></div>
+  </div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sv{display:flex;flex-direction:column;gap:12px;padding:24px 22px;border:1px solid var(--line);border-radius:18px;background:var(--pan);transition:border-color .2s,translate .2s}
+.sv:hover{border-color:var(--red);translate:0 -4px}
+.sv .f{font:13px/1 "JetBrains Mono",monospace;color:var(--mute)}
+.sv .f b{color:var(--ok);font-weight:500}
+.sv ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px;color:var(--mute)}
+.sv li::before{content:"→ ";color:var(--red)}
+.sv .pr{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font:13px/1.9 "JetBrains Mono",monospace;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;margin:2px 4px 0 0;padding:2px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg);font:500 13px/1.6 "JetBrains Mono",monospace;cursor:pointer}
+.chip:hover{border-color:var(--red);color:var(--red)}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;font:14px/1.6 "JetBrains Mono",monospace}
+.route b{display:block;color:var(--fg);margin-bottom:4px}.route p{color:var(--mute);font-family:Inter,sans-serif;font-size:15px}
+.route div::before{content:attr(data-n);display:block;color:var(--red);font-weight:700;margin-bottom:6px}
+@media(max-width:1050px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.route{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc,.route{grid-template-columns:1fr}}
+</style>
+<section class="band" id="compile" data-stage="compiling services" style="background:linear-gradient(180deg,var(--bg),#0f0f11)"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[2/6] Compiling lib/services/...<br><b>✓</b> 4 targets compiled</p><h2>What I build</h2></div><p class="lede">Four kinds of software, one developer from the first screen to the release. Each target lists work already shipped: tap a name to run it.</p></div>
+  <div class="svc">
+    <article class="sv"><p class="f"><b>✓</b> mobile_apps.dart</p><h3>Mobile apps</h3><p>Android and iOS apps in Flutter, from Figma screens to a store release.</p><ul><li>Flutter, GetX, Provider, Riverpod</li><li>Firebase or your own REST API</li><li>Login, payments, maps, charts</li><li>Google Play release and updates</li></ul><p class="pr">shipped:<br><button class="chip" data-run="bazar">Bazar Lens</button><button class="chip" data-run="ovipray">Ovipray</button><button class="chip" data-run="ilynk">ILYNK</button></p></article>
+    <article class="sv"><p class="f"><b>✓</b> web_apps.js</p><h3>Web apps and websites</h3><p>Business websites and web apps that load fast and are easy to run.</p><ul><li>React, Vite, Tailwind CSS</li><li>Node.js and Express APIs</li><li>SQLite, MongoDB, Turso, Firestore</li><li>Vercel hosting, 3D with Three.js</li></ul><p class="pr">shipped:<br><button class="chip" data-run="smarttag">SmartTag</button><button class="chip" data-run="stillwater">Stillwater</button></p></article>
+    <article class="sv"><p class="f"><b>✓</b> pos_systems.js</p><h3>POS systems</h3><p>Point of sale for restaurants, shops, clinics and hospitals in Bangladesh.</p><ul><li>BDT pricing, VAT, service charge</li><li>bKash, Nagad, card and cash</li><li>Kitchen tickets, 80mm receipts</li><li>Staff PINs, roles, audit trail</li></ul><p class="pr">shipped:<br><button class="chip" data-run="bhoj">Bhoj</button><button class="chip" data-run="curaline">Curaline</button></p></article>
+    <article class="sv"><p class="f"><b>✓</b> erp_software.js</p><h3>ERP and business software</h3><p>Back-office systems that run a company: sales, accounts, stock and people.</p><ul><li>Double-entry accounting</li><li>CRM, bookings, installments</li><li>Procurement, HR and payroll</li><li>Roles and live dashboards</li></ul><p class="pr">shipped:<br><button class="chip" data-run="dalan">Dalan ERP</button></p></article>
+  </div>
+  <div class="route"><div data-n="01 scope"><b>We agree what to build</b><p>For whom, and what done looks like.</p></div><div data-n="02 design"><b>Screens in Figma first</b><p>You see the app before any code.</p></div><div data-n="03 build"><b>Small, testable steps</b><p>Clean architecture and real data from day one.</p></div><div data-n="04 ship"><b>Release and handover</b><p>Store or web deployment, source code handed over.</p></div></div>
+</div></section>
+
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.flt button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--pan);cursor:pointer;font:500 13px/1 "JetBrains Mono",monospace}
+.flt button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.player{display:grid;grid-template-columns:270px minmax(0,1fr) 350px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--pan)}
+.plist{display:flex;flex-direction:column;border-right:1px solid var(--line);overflow:auto;max-height:700px}
+.plist button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;align-items:center;width:100%;padding:14px 18px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;transition:background .15s}
+.plist button:hover{background:var(--pan2)}
+.plist button[aria-selected=true]{background:var(--bg);box-shadow:inset 3px 0 0 var(--red)}
+.plist .dot{grid-row:span 2;width:8px;height:8px;border-radius:50%;background:var(--line)}
+.plist [aria-selected=true] .dot{background:var(--red);box-shadow:0 0 0 4px rgba(255,68,51,.2)}
+.plist b{font:700 16px/1.2 "Inter Tight",sans-serif}.plist small{font:12.5px/1.3 "JetBrains Mono",monospace;color:var(--mute)}
+.pstage{display:grid;grid-template-rows:minmax(0,1fr) auto auto;background:radial-gradient(90% 70% at 50% 28%,var(--tint,#222),#050505 78%);transition:background .5s}
+.sbox{display:grid;place-items:center;min-height:560px;padding:30px 24px 8px}
+.scr{position:relative;overflow:hidden;background:#050505}
+.scr.ph{height:min(520px,64vh);aspect-ratio:9/19.5;padding:7px;border-radius:34px;box-shadow:inset 0 0 0 1.5px #3a4046,0 30px 60px -20px rgba(0,0,0,.8)}
+.scr.pr{height:min(580px,68vh);aspect-ratio:810/1440;border-radius:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}.scr.pr img{border-radius:20px}
+.scr.tb{width:100%;max-width:660px;padding:9px;border-radius:18px;box-shadow:inset 0 0 0 1.5px #3a4046,0 30px 60px -20px rgba(0,0,0,.8)}
+.scr img,.scr svg{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:27px}
+.scr.tb img{height:auto;aspect-ratio:4/3;border-radius:10px}.scr.tb.wide img{aspect-ratio:16/9;object-position:center}
+.scr::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 65%);translate:-130% 0}
+.scr.flash::after{animation:sweep .6s ease-out}.scr.flash img,.scr.flash svg{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes sweep{to{translate:130% 0}}@keyframes pop{from{opacity:.2;scale:.97}}
+.pctl{display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 16px 16px}
+.nb{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:rgba(0,0,0,.5);font-size:20px;cursor:pointer}
+.rk{display:grid;place-items:center;width:66px;height:66px;border:0;border-radius:50%;background:radial-gradient(circle at 40% 30%,#ff7a6e,#ff4433 50%,#a8160e);color:#fff;cursor:pointer;box-shadow:inset 0 -5px 0 rgba(0,0,0,.25),0 5px 0 #5c0b06,0 0 30px rgba(255,68,51,.35);transition:translate .08s,box-shadow .08s}
+.rk:active{translate:0 4px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25),0 1px 0 #5c0b06}
+.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--red)}
+.cl{padding:9px 18px;border-top:1px solid var(--line);background:rgba(0,0,0,.55);font:12.5px/1.5 "JetBrains Mono",monospace;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinfo{display:flex;flex-direction:column;gap:18px;padding:26px 24px;border-left:1px solid var(--line);overflow:auto;max-height:700px}
+.pinfo .f{font:13px/1 "JetBrains Mono",monospace;color:var(--mute)}
+.pinfo h3{margin-top:8px;font-size:34px;font-weight:800;letter-spacing:-.03em}
+.pinfo .kd{margin-top:4px;color:var(--mute);font-size:15px}
+.pinfo .one{margin-top:12px;font-size:16.5px}
+.pinfo h4{margin:0 0 10px;font:700 13px/1.3 "JetBrains Mono",monospace;color:var(--red)}
+.pinfo ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:15px;color:#d9d5cc}
+.pinfo li::marker{color:var(--red)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{padding:3px 9px;border:1px solid var(--line);border-radius:6px;font:12.5px/1.5 "JetBrains Mono",monospace;color:var(--mute);white-space:nowrap}
+.lk{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;font:600 14px/1 "JetBrains Mono",monospace}
+.lk a{color:var(--fg)}.lk .mu{color:var(--mute);font-weight:400}
+.ctx{margin-top:12px;font:13px/1.5 "JetBrains Mono",monospace;color:var(--mute)}
+.ill{position:absolute;left:12px;bottom:12px;padding:3px 8px;border-radius:5px;background:rgba(0,0,0,.7);font:12.5px/1.4 "JetBrains Mono",monospace;color:var(--mute)}
+@media(max-width:1180px){.player{grid-template-columns:250px minmax(0,1fr)}.pinfo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 36px;border-left:0;border-top:1px solid var(--line);max-height:none}}
+@media(max-width:760px){.player{grid-template-columns:1fr}.plist{flex-direction:row;max-height:none;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}.plist button{flex:none;width:auto;min-width:160px;border-bottom:0;border-right:1px solid var(--line);scroll-snap-align:start}.plist button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--red)}.sbox{min-height:0;padding:22px 14px 6px}.scr.ph{height:min(460px,60svh)}.pinfo{display:flex}}
+</style>
+<section class="band" id="assets" data-stage="building assets"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[3/6] Building assets: projects/...<br><b>✓</b> 11 builds packaged</p><h2>Selected work</h2></div><p class="lede">Pick a build to boot it on the device, then hit the red key, or press <b class="mono">r</b>, to hot reload through its real screens.</p></div>
+  <div class="flt" id="flt"><button type="button" data-f="all" aria-pressed="true">--all</button><button type="button" data-f="mobile" aria-pressed="false">--mobile</button><button type="button" data-f="web" aria-pressed="false">--web</button><button type="button" data-f="erp" aria-pressed="false">--pos-erp</button></div>
+  <div class="player">
+    <div class="plist" id="plist" role="tablist" aria-label="Projects"></div>
+    <div class="pstage" id="pstage">
+      <div class="sbox"><div class="scr" id="scr"></div></div>
+      <div class="pctl"><button type="button" class="nb" id="pv" aria-label="Previous screen">‹</button><button class="rk" type="button" id="rk" aria-label="Hot reload to the next screen"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z" fill="currentColor"/></svg></button><button type="button" class="nb" id="nx" aria-label="Next screen">›</button><div class="dots" id="dots"></div></div>
+      <p class="cl" id="cl">$ flutter run</p>
+    </div>
+    <div class="pinfo" id="pinfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.tests{border:1px solid var(--line);border-radius:18px;background:var(--pan);overflow:hidden;font:14px/1.6 "JetBrains Mono",monospace}
+.tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 22px;border-top:1px solid var(--line)}
+.tr:first-child{border-top:0}
+.tr .ps{padding:2px 8px;border-radius:5px;background:rgba(95,211,138,.14);color:var(--ok);font-weight:700;font-size:12.5px}
+.tr .ms{color:var(--mute);font-size:13px;white-space:nowrap}
+.tr p b{color:var(--fg);font-family:Inter,sans-serif;font-size:16px;font-weight:600}
+.tr p span{display:block;color:var(--mute);font-family:Inter,sans-serif;font-size:14.5px}
+.tr.big{padding:26px 22px;background:linear-gradient(90deg,rgba(255,68,51,.14),transparent 70%)}
+.tr.big p b{font-family:"Inter Tight",sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.02em}
+.sum{padding:14px 22px;border-top:1px solid var(--line);color:var(--ok)}
+@media(max-width:600px){.tr{grid-template-columns:auto minmax(0,1fr)}.tr .ms{display:none}}
+</style>
+<section class="band" id="tests" data-stage="running tests"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[4/6] Running tests...<br><b>✓</b> all passed</p><h2>Proof it works</h2></div><p class="lede">Achievements and credentials, written as the test suite they are.</p></div>
+  <div class="tests">
+    <div class="tr big"><span class="ps">PASS</span><p><b>Champion, EdTech category</b><span>MillionX Bangladesh, National AI Innovation Hackathon 2025</span></p><span class="ms">2025</span></div>
+    <div class="tr"><span class="ps">PASS</span><p><b>Ships in production at a company</b><span>App Developer at PulseTech Ltd: MedBox customer, operations and delivery apps, and MediPOS</span></p><span class="ms">Jul 2026</span></div>
+    <div class="tr"><span class="ps">PASS</span><p><b>Holds a CS degree</b><span>B.Sc. in Computer Science and Engineering, Daffodil International University, CGPA 3.50 of 4.00</span></p><span class="ms">Jan 2026</span></div>
+    <div class="tr"><span class="ps">PASS</span><p><b>Works across the whole stack</b><span>Flutter apps plus Node.js, Express and React systems with their own databases</span></p><span class="ms">15+ builds</span></div>
+    <div class="tr"><span class="ps">PASS</span><p><b>Handles money safely</b><span>Stripe Connect payouts, payment gateways, bKash and Nagad, double-entry accounting</span></p><span class="ms">4 projects</span></div>
+    <p class="sum">Tests: 5 passed, 0 failed</p>
+  </div>
+</div></section>
+
+<style>
+.gl{position:relative;margin:0;padding:0;list-style:none}
+.gl::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:2px;background:var(--line)}
+.gl>li{position:relative;display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:0 0 38px 44px}
+.gl>li::before{content:"";position:absolute;left:3px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--ty)}
+.gl>li.hd::before{border-color:var(--red);background:var(--red);box-shadow:0 0 0 6px rgba(255,68,51,.18)}
+.gl>li.edu::before{border-color:var(--ok)}
+.when{font:13.5px/1.6 "JetBrains Mono",monospace;color:var(--mute);white-space:nowrap}
+.when b{display:inline-block;margin-bottom:4px;padding:0 7px;border-radius:5px;background:var(--red);color:#fff;font-weight:700;font-size:12px}
+.when b.tg{background:var(--ok);color:#06200f}
+.gl h3{font-size:24px}.gl .at{color:var(--mute);font-size:15px;margin-top:2px}
+.gl ul{margin:12px 0 0;padding-left:18px;display:grid;gap:5px}
+.gl li li::marker{color:var(--red)}
+@media(max-width:700px){.gl>li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="link" data-stage="linking experience"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[5/6] Linking experience...<br>$ git log --graph --oneline career</p><h2>Where I've worked</h2></div><p class="lede">Three companies in eighteen months, each one a step up in scale and responsibility.</p></div>
+  <ol class="gl">
+    <li class="hd"><p class="when"><b>HEAD → main</b><br>Jul 2026 to now</p><div><h3>App Developer, PulseTech Ltd</h3><p class="at">Full-time, Tejgaon, Dhaka</p><ul><li>Ship new features across the MedBox app suite: the customer, operations and delivery apps.</li><li>Updated the UI and improved existing features of MediPOS.</li><li>Build responsive screens from Figma designs, fix UI issues and improve performance.</li><li>Integrate REST APIs with structured state management and reusable widgets, in Git with the team.</li></ul></div></li>
+    <li><p class="when">Jan to Jul 2026</p><div><h3>Flutter Developer, Ovipray</h3><p class="at">Remote, Dhaka</p><ul><li>Developed a Learning Management System app in Flutter for the Bengali market.</li><li>Built course listing, enrollment and video lessons on REST APIs.</li><li>Added OTP flows, JWT token refresh and secure storage on a GetX architecture.</li></ul></div></li>
+    <li class="edu"><p class="when"><b class="tg">tag: graduated</b><br>Jan 2026</p><div><h3>B.Sc. in Computer Science and Engineering</h3><p class="at">Daffodil International University, Dhaka. CGPA 3.50 of 4.00</p></div></li>
+    <li><p class="when">Jul to Dec 2025</p><div><h3>Flutter Developer, Arklab AI</h3><p class="at">6-month contract, remote</p><ul><li>Developed a marketplace app for listing and buying goods and services.</li><li>Built listing, detail and profile screens.</li><li>Integrated a payment gateway for secure buyer and seller transactions.</li></ul></div></li>
+  </ol>
+</div></section>
+
+<style>
+#deploy{background:radial-gradient(90% 60% at 80% 0%,rgba(255,68,51,.16),transparent 60%),var(--bg)}
+.ok{display:flex;align-items:center;gap:14px;margin-bottom:28px;padding:16px 20px;border:1px solid rgba(95,211,138,.4);border-radius:14px;background:rgba(95,211,138,.08);font:14px/1.5 "JetBrains Mono",monospace}
+.ok b{color:var(--ok)}
+.cg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
+.q{margin:0 0 20px;padding:0;border:0}
+.q legend,.q>span{display:block;margin-bottom:9px;font:500 14px/1.4 "JetBrains Mono",monospace}
+.q legend::before,.q>span::before{content:"? ";color:var(--ok);font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:1px solid var(--line);border-radius:9px;background:var(--pan);font:500 13.5px/1 "JetBrains Mono",monospace;cursor:pointer;white-space:nowrap}
+.opt input:checked+span{background:var(--red);border-color:var(--red);color:#fff}
+.opt input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.inp{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--pan);font:16px/1.4 "JetBrains Mono",monospace}
+textarea.inp{resize:vertical}
+.tk{position:sticky;top:80px;border:1px solid var(--line);border-radius:16px;background:var(--pan);overflow:hidden}
+.tkh{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font:13px/1 "JetBrains Mono",monospace;color:var(--mute)}
+.tk pre{margin:0;padding:16px 18px;font-size:13px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;min-height:210px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 16px}.acts .btn{min-height:44px;font-size:13px;padding:0 14px}
+#cp-s{padding:0 16px 14px;font:13px/1.4 "JetBrains Mono",monospace;color:var(--ok);min-height:1.4em}
+.sh{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:#070708;font:13.5px/1.7 "JetBrains Mono",monospace}
+.sh .out{max-height:220px;overflow:auto;padding:14px 16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.sh .in{display:flex;gap:8px;align-items:center;padding:6px 16px 12px}
+.sh input{flex:1;min-width:0;height:30px;border:0;background:none;outline:none;font:16px/1 "JetBrains Mono",monospace;caret-color:var(--red)}
+.sh a{color:var(--ty)}.cb{padding:0;border:0;background:none;color:var(--ty);text-decoration:underline;cursor:pointer;font:inherit}
+@media(max-width:1000px){.cg{grid-template-columns:1fr}.tk{position:static}}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="deploy" data-stage="deploying"><div class="wrap">
+  <div class="stage-h"><div><p class="log">[6/6] Deploying...</p><h2>Ship your project with me</h2></div><p class="lede">Answer a few prompts. Your request writes itself on the right, ready to send by email or WhatsApp.</p></div>
+  <p class="ok"><b>✓ Build succeeded.</b> farhan-release.apk is ready to hire. <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener" style="margin-left:auto;color:var(--fg);font-weight:700">↓ download CV</a> <a href="https://drive.google.com/file/d/1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe/view?usp=sharing" target="_blank" rel="noopener" style="color:var(--mute)">view</a></p>
+  <div class="cg">
+    <form id="of" novalidate>
+      <fieldset class="q"><legend>What do you need?</legend><div class="opts">
+        <label class="opt"><input type="checkbox" name="need" value="Mobile app" id="n1"><span>mobile app</span></label>
+        <label class="opt"><input type="checkbox" name="need" value="Web app or website" id="n2"><span>web app / website</span></label>
+        <label class="opt"><input type="checkbox" name="need" value="POS system" id="n3"><span>POS system</span></label>
+        <label class="opt"><input type="checkbox" name="need" value="ERP or business software" id="n4"><span>ERP software</span></label>
+        <label class="opt"><input type="checkbox" name="need" value="Fixes or features in an existing app" id="n5"><span>fixes / features</span></label>
+      </div></fieldset>
+      <fieldset class="q"><legend>Timeline</legend><div class="opts">
+        <label class="opt"><input type="radio" name="tl" value="Under 1 month" id="t1"><span>&lt; 1 month</span></label>
+        <label class="opt"><input type="radio" name="tl" value="1 to 3 months" id="t2"><span>1-3 months</span></label>
+        <label class="opt"><input type="radio" name="tl" value="3+ months" id="t3"><span>3+ months</span></label>
+        <label class="opt"><input type="radio" name="tl" value="Not sure yet" id="t4"><span>not sure</span></label>
+      </div></fieldset>
+      <fieldset class="q"><legend>Budget (USD)</legend><div class="opts">
+        <label class="opt"><input type="radio" name="bg" value="Under $500" id="b1"><span>&lt; $500</span></label>
+        <label class="opt"><input type="radio" name="bg" value="$500 to $2,000" id="b2"><span>$500-2k</span></label>
+        <label class="opt"><input type="radio" name="bg" value="$2,000 to $5,000" id="b3"><span>$2k-5k</span></label>
+        <label class="opt"><input type="radio" name="bg" value="$5,000+" id="b4"><span>$5k+</span></label>
+        <label class="opt"><input type="radio" name="bg" value="Let's discuss" id="b5"><span>let's discuss</span></label>
+      </div></fieldset>
+      <div class="two"><label class="q"><span>Your name</span><input class="inp" type="text" id="f-name" autocomplete="name"></label><label class="q"><span>Email or WhatsApp</span><input class="inp" type="text" id="f-reach" autocomplete="email"></label></div>
+      <label class="q"><span>About the project</span><textarea class="inp" id="f-note" rows="4" placeholder="Who is it for, and what should it do?"></textarea></label>
+    </form>
+    <div class="tk"><div class="tkh"><span>request.txt</span><span>auto-generated</span></div><pre id="rc" aria-live="polite"></pre><div class="acts"><a class="btn red" id="a-mail" href="mailto:mahmudkhanfarhan2001@gmail.com">send --email</a><a class="btn" id="a-wa" href="https://wa.me/8801856406497">send --whatsapp</a><button class="btn" type="button" id="a-cp">copy</button></div><p id="cp-s" role="status"></p></div>
+  </div>
+  <div class="sh" aria-label="Terminal"><div class="out" id="tout"></div><div class="in"><span><span class="g">guest@farhan</span>:<span class="ty">~</span>$</span><input id="tin" type="text" autocomplete="off" spellcheck="false" aria-label="Type a command"></div></div>
+</div></section>
+
+<style>
+.foot{padding:40px max(5vw,16px);border-top:1px solid var(--line);font:13px/1.8 "JetBrains Mono",monospace;color:var(--mute)}
+.fw{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;max-width:1240px;margin:0 auto}
+.foot a{color:var(--fg)}
+</style>
+<footer class="foot"><div class="fw"><span>email <a href="mailto:mahmudkhanfarhan2001@gmail.com">mahmudkhanfarhan2001@gmail.com</a> · phone <a href="tel:+8801856406497">+880 1856 406497</a> · <a href="https://www.fiverr.com/farhan_mahmud26">fiverr</a> · <a href="https://www.linkedin.com/in/farhan-mahmud2001">linkedin</a> · <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener">download cv</a></span><span>© 2026 Farhan Mahmud · exit code 0</span></div></footer>
+
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- code portrait ---------- */
+const SRC="class Farhan extends StatelessWidget{@override Widget build(BuildContext c)=>Developer(role:'Flutter',stack:[Flutter,Dart,Node,React],builds:['apps','web','POS','ERP'],based:'Dhaka',award:'MillionX 2025',status:Status.openToWork);} final router=GoRouter(routes:[home,work,hire]); Future<void> ship() async{await build();await test();await deploy();} ";
+const GL="01{}<>/;=#*+";
+const pt=$('#pt'),cv=$('#cv'),photo=$('#ptimg');
+let lum=null,cols=0,rows=0,cw=0,ch=0,off=0,lens=null,W=0,H=0,dpr=1,crop=[0,0,1,1],vis=true;
+const prep=()=>{
+  const r=pt.getBoundingClientRect();W=r.width;H=r.height;if(!W||!H)return;dpr=Math.min(2,devicePixelRatio||1);
+  cv.width=W*dpr;cv.height=H*dpr;
+  const fs=W<420?6.8:W<760?7.6:8.6;ch=fs*1.2;cw=fs*.62;cols=Math.floor(W/cw);rows=Math.floor(H/ch);
+  const iw=photo.naturalWidth,ih=photo.naturalHeight,ir=iw/ih,br=W/H;let sw=iw,sh=ih,sx=0,sy=0;
+  if(ir>br){sw=ih*br;sx=(iw-sw)/2}else{sh=iw/br;sy=(ih-sh)*.16}crop=[sx,sy,sw,sh];
+  try{
+    const o=document.createElement('canvas');o.width=cols;o.height=rows;const x=o.getContext('2d');
+    x.drawImage(photo,sx,sy,sw,sh,0,0,cols,rows);
+    const d=x.getImageData(0,0,cols,rows).data,raw=new Float32Array(cols*rows);
+    for(let i=0;i<raw.length;i++)raw[i]=(.299*d[i*4]+.587*d[i*4+1]+.114*d[i*4+2])/255;
+    const srt=Float32Array.from(raw).sort(),lo=srt[Math.floor(srt.length*.3)],hi=srt[Math.floor(srt.length*.997)];
+    lum=new Float32Array(raw.length);for(let i=0;i<raw.length;i++){const n=Math.min(1,Math.max(0,(raw[i]-lo)/(hi-lo)));lum[i]=Math.pow(n,.62)}
+  }catch(e){lum=null;pt.classList.add('fallback')}
+};
+const draw=t=>{
+  if(!lum)return;const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  g.font=(ch/1.2)+'px "JetBrains Mono",monospace';g.textBaseline='top';
+  const band=lens||reduce?-1e9:(((t||0)/5600)%1.35-.15)*H,bw=ch*3.5,R=Math.min(W,H)*.19;
+  for(let y=0;y<rows;y++){const yy=y*ch,db=Math.abs(yy-band);
+    for(let x=0;x<cols;x++){const l=lum[y*cols+x];if(l<.2)continue;
+      let c=SRC[(y*cols+x+off)%SRC.length],a=Math.min(1,l*1.25),col;
+      if(lens){const dx=x*cw-lens.x,dy=yy-lens.y,dd=Math.sqrt(dx*dx+dy*dy);if(dd<R)continue;if(dd<R*1.5){c=GL[(Math.random()*GL.length)|0];g.fillStyle='rgba(255,255,255,'+a+')';g.fillText(c,x*cw,yy);continue}}
+      if(db<bw){const k=1-db/bw;g.fillStyle='rgba(255,255,255,'+Math.min(1,a+k)+')'}
+      else g.fillStyle=l>.72?'rgba(255,246,236,'+a+')':l>.46?'rgba(205,198,188,'+a+')':'rgba(255,68,51,'+Math.min(1,a*1.5)+')';
+      g.fillText(c,x*cw,yy)}}
+  if(lens){g.save();g.beginPath();g.arc(lens.x,lens.y,R,0,7);g.clip();g.drawImage(photo,crop[0],crop[1],crop[2],crop[3],0,0,W,H);g.restore();
+    g.strokeStyle='#ff4433';g.lineWidth=2;g.beginPath();g.arc(lens.x,lens.y,R,0,7);g.stroke();
+    g.fillStyle='#ff4433';g.font='600 12px "JetBrains Mono",monospace';g.fillText('decompiled',lens.x-R+10,lens.y+R+8)}
+};
+let lastT=0;
+const loop=t=>{if(vis&&t-lastT>70){off=(off+1)%SRC.length;draw(t);lastT=t}requestAnimationFrame(loop)};
+const startPortrait=()=>{prep();draw(0);if(!reduce&&lum)requestAnimationFrame(loop)};
+const pos=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+pt.addEventListener('pointermove',e=>{lens=pos(e);if(reduce)draw(0)});
+pt.addEventListener('pointerdown',e=>{lens=pos(e);draw(0)});
+pt.addEventListener('pointerleave',()=>{lens=null;draw(0)});
+pt.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')setTimeout(()=>{lens=null;draw(0)},900)});
+if(photo.complete&&photo.naturalWidth)startPortrait();else photo.addEventListener('load',startPortrait);
+const pro=new ResizeObserver(()=>{if(photo.naturalWidth){prep();draw(0)}});pro.observe(pt);
+const pio=new IntersectionObserver(es=>{vis=es[0].isIntersecting});pio.observe(pt);
+
+/* ---------- build progress ---------- */
+const stg=$('#stg'),pct=$('#pct'),prog=$('#prog'),secs=$$('[data-stage]'),links=$$('#stages a');
+const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-innerHeight,p=max>0?Math.min(100,Math.round(scrollY/max*100)):100;pct.textContent=p+'%';prog.style.width=p+'%';
+  let curI=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)curI=i});
+  stg.textContent=p>=99?'· ✓ build succeeded':curI<0?'· starting':'· '+secs[curI].dataset.stage+'...';
+  links.forEach((a,i)=>{a.classList.toggle('on',i===curI);a.classList.toggle('done',i<curI||p>=99)})};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- projects ---------- */
+const P=[
+{id:'dalan',file:'dalan_erp/',name:'Dalan',kind:'Real estate ERP, web',cats:['web','erp'],w:'w2',tint:'#0e4a37',type:'web',shots:['dalan-dashboard','dalan-projects','dalan-kpis'],
+ one:'A full ERP for Bangladeshi real estate developers, from landowner deals to money receipts.',stack:['Node.js','Express','React','Vite','Tailwind CSS','Recharts','SQLite'],
+ pts:['Projects and flats, landowner joint ventures, CRM, bookings with installment schedules, and money receipts.','Double-entry accounting, construction, procurement, and HR and payroll modules.','Role-based access for six user roles.','A dashboard of sales, collections, receivables and project progress, drawn with Recharts.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
+{id:'bazar',file:'bazar_lens.apk',name:'Bazar Lens',kind:'Grocery price tracker, Android',cats:['mobile'],tint:'#0e5a3a',type:'promo',shots:['bazar-1','bazar-2','bazar-3','bazar-4','bazar-5','bazar-6'],
+ one:"Today's grocery prices from nearby shops and markets, crowdsourced on a live map in Bangla and English.",stack:['Flutter','Android','Google Sign-In'],
+ pts:['Bilingual Bangla and English app; prices from nearby shops on a live map, with area search and sorting by nearest, best deal or newest.','Price comparison (lowest, average, highest) with price-history charts, and a Deals tab for verified lower prices.','Quick price reports that other users can confirm or flag, backed by trust scores and a leaderboard.','Google sign-in, light and dark mode, and notifications.'],ctx:'Available on Google Play.',links:[['Google Play','https://play.google.com/store/apps/details?id=com.bazarlens.app']]},
+{id:'ovipray',file:'ovipray.apk',name:'Ovipray',kind:'E-learning app (LMS)',cats:['mobile'],tint:'#4a1216',type:'mob',shots:['ovipray-1','ovipray-2','ovipray-3','ovipray-4'],
+ one:'A Bengali-market learning app with courses, video lessons, quizzes, payments and forums.',stack:['Flutter','GetX','REST API','Secure Storage','JWT refresh'],
+ pts:['Onboarding, authentication, course discovery, enrollment, orders, payments, profiles, notifications, notes, assignments, forums and quizzes.','Email and password login, OTP registration and OTP password recovery, with validation and localized feedback.','GetX for dependency injection, reactive state, routing and a feature-based structure.','REST APIs with token refresh and session handling; secure token storage, video playback and WebView checkout.'],ctx:'Built as Flutter Developer at Ovipray, January to July 2026.',links:[]},
+{id:'ilynk',file:'ilynk.apk',name:'ILYNK',kind:'Dual-role marketplace',cats:['mobile'],tint:'#272b63',type:'mob',shots:['ilynk-1','ilynk-2','ilynk-3','ilynk-4'],
+ one:'A marketplace where service providers, product sellers and clients meet, with Stripe Connect payouts.',stack:['Flutter','Firebase','Cloud Functions','Stripe Connect','GetX'],
+ pts:['A dual-role marketplace for service providers, product sellers and clients.','User authentication and Stripe Connect payments with commissions and payouts.','Firebase Cloud Functions for server-side logic, and GetX for application state.'],ctx:'Private client build.',links:[]},
+{id:'bhoj',file:'bhoj_pos/',name:'Bhoj',kind:'Restaurant POS, web',cats:['web','erp'],tint:'#5a3d14',type:'web',shots:['bhoj-floor','bhoj-menu'],
+ one:'A restaurant POS for Bangladesh: table floor, kitchen tickets, bKash and Nagad, 80mm receipts.',stack:['Node.js','SQLite','JavaScript'],
+ pts:['BDT pricing, VAT and service charge; bKash, Nagad, card and cash payments.','Kitchen order tickets (KOT), a kitchen display and 80mm thermal receipts.','PIN-based staff login with server-enforced role permissions, lockout after failed attempts and a per-order audit trail.','Customer QR ordering for dine-in tables, takeaway and home delivery.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
+{id:'curaline',file:'curaline/',name:'Curaline',kind:'Hospital POS and doctor serials, web',cats:['web','erp'],tint:'#16584a',type:'web',shots:['curaline-portal'],
+ one:'A white-label hospital system for doctor serials, live queues, billing and pharmacy stock.',stack:['Node.js','JavaScript','HTML and CSS','Zero dependencies'],
+ pts:['Doctor serial booking, live queue tracking and a waiting-room token display.','Billing, pharmacy stock and reports, built on Node.js with zero npm dependencies.','A patient portal for online booking with booking codes, live wait estimates, and abuse limits per device and phone number.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
+{id:'smarttag',file:'smarttag/',name:'SmartTag',kind:'QR lost and found service, web',cats:['web'],w:'w2',tint:'#10243b',type:'web',shots:['smarttag-1','smart-m'],
+ one:'Owners print QR stickers; whoever finds a lost item scans it to call, WhatsApp or message the owner.',stack:['Express.js','Turso','SQLite','Vercel'],
+ pts:['Owners create branded QR stickers; finders scan them to call, WhatsApp or message the owner with their location.','Editable contact details that update every printed tag, per-item privacy controls, a lost-mode alert and admin approval for new accounts.','Serverless on Vercel with a Turso database, and a local SQLite fallback for zero-setup development.'],ctx:'Live and open to try.',links:[['Live site','https://smarttag-bd.vercel.app']]},
+{id:'hosp',file:'hospital.apk',name:'Hospital Management',kind:'Patient and doctor care app',cats:['mobile'],tint:'#164c66',type:'mob',shots:['hosp-1','hosp-2','hosp-3','hosp-4'],
+ one:'Patients book doctors, track medicines and tests, and chat with an AI health assistant.',stack:['Flutter','Firebase','Gemini API','Provider','REST API'],
+ pts:['Patients register, find doctors, book visits, track medicines and tests, and chat with an AI health assistant.','Doctor-side features for bookings and patient information, with a separate AI doctor mode.','Firebase Authentication and Firestore for login and real-time data.','Provider for state, with AI API keys kept out of the app code.'],ctx:'Demo available on request.',links:[]},
+{id:'crafty',file:'craftybay.apk',name:'CraftyBay',kind:'E-commerce app',cats:['mobile'],tint:'#135e57',type:'mob',shots:['crafty-1','crafty-2','crafty-3'],
+ one:'A shopping app with categories, product pages, cart and checkout over a live REST API.',stack:['Flutter','GetX','REST API','Shared Preferences'],
+ pts:['Product categories, product details, cart management and checkout.','GetX state management for product data, user profiles and cart state.','REST APIs for live product listings and promotional slider content.'],ctx:'Demo available on request.',links:[]},
+{id:'postfeed',file:'postfeed.apk',name:'PostFeed',kind:'Image sharing app and API',cats:['mobile'],tint:'#243238',type:'mob',shots:['post-1','post-2','post-3'],
+ one:'A photo feed with uploads, captions and editing, running on my own Express and MongoDB backend.',stack:['Flutter','Node.js','Express','MongoDB','GetX'],
+ pts:['Post creation, image uploads, captions and a dynamic feed.','A RESTful Express backend with CRUD endpoints for posts.','Image upload with Multer, MongoDB for persistence and cloud image storage.','Editing and deleting captions and posts.'],ctx:'Demo available on request.',links:[]},
+{id:'stillwater',file:'stillwater/',name:'Stillwater',kind:'3D virtual aquarium, web',cats:['web'],w:'w3',tint:'#0b2a30',type:'scene',shots:['stillwater-1'],
+ one:'A browser aquarium that runs on the real clock: fish grow over days, get hungry, sleep, breed and fall ill if neglected.',stack:['React','TypeScript','Three.js (R3F)','Zustand','Vite'],
+ pts:['A 3D aquarium simulation that follows the real clock: fish grow, get hungry, sleep, breed and fall ill if neglected.','Aquascaping, water care, a photo mode with 4K export, synthesized sound, and graphics that adapt to the frame rate.','Works offline after the first visit, with progress saved in the browser. Published on itch.io and Vercel.'],ctx:'Live and playable in the browser.',links:[['Play it','https://stillwater-gold.vercel.app'],['itch.io','https://farhan2001.itch.io/stillwater']]}
+];
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const bazarArt='<svg viewBox="0 0 180 390" aria-hidden="true"><rect width="180" height="390" fill="#eef1e6"/><g stroke="#fff" stroke-width="12" fill="none"><path d="M-10 120 200 90M60 -10 90 400M-10 260 200 300M140 -10 120 400"/></g><g fill="#dfe5d3"><rect x="10" y="50" width="40" height="40" rx="6"/><rect x="100" y="140" width="50" height="70" rx="6"/><rect x="10" y="150" width="60" height="60" rx="6"/></g><rect width="180" height="40" fill="#fff"/><text x="14" y="26" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#1d2a12">Bazar Lens</text><g font-family="Inter,sans-serif" font-weight="700" font-size="13"><g transform="translate(28 96)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#1d2a12"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 62</text></g><g transform="translate(108 118)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#e5261b"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 58</text></g><g transform="translate(40 232)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#1d2a12"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 65</text></g></g><rect x="8" y="276" width="164" height="104" rx="16" fill="#fff"/><text x="22" y="302" font-family="Inter,sans-serif" font-weight="700" font-size="14" fill="#1d2a12">Rice, 1 kg</text><text x="22" y="322" font-family="Inter,sans-serif" font-size="12.5" fill="#59616a">Lowest nearby</text><rect x="22" y="334" width="136" height="8" rx="4" fill="#e6eadc"/><rect x="22" y="334" width="60" height="8" rx="4" fill="#e5261b"/><text x="22" y="364" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#1d2a12">৳ 58 to ৳ 65</text></svg>';
+const img=(s,alt,lazy=true)=>'<img src="img/'+s+'.webp" alt="'+esc(alt)+'"'+(lazy?' loading="lazy"':'')+'>';
+const isPhone=s=>s==='__art'||!/^(dalan|bhoj|curaline|smarttag-1|stillwater)/.test(s);
+const linksH=p=>p.links.length?p.links.map(([t,u])=>'<a href="'+esc(u)+'">'+esc(t)+' ↗</a>').join(''):'<span class="mu">demo on request</span>';
+const plist=$('#plist'),scr=$('#scr'),pst=$('#pstage'),pinfo=$('#pinfo');let rp=P[0],ri=0;
+plist.innerHTML=P.map(p=>'<button type="button" role="tab" aria-selected="false" data-sel="'+p.id+'" data-c="'+p.cats.join(' ')+'"><i class="dot"></i><b>'+esc(p.name)+'</b><small>'+esc(p.file)+'</small></button>').join('');
+const screens=p=>p.type==='art'?['__art']:p.shots;
+const show=flash=>{const s=screens(rp)[ri];scr.className='scr '+(rp.type==='promo'?'pr':isPhone(s)?'ph':'tb'+(rp.type==='scene'?' wide':''));
+  scr.innerHTML=(s==='__art'?bazarArt+'<span class="ill">illustration</span>':img(s,rp.name+' screen '+(ri+1),false));
+  $('#dots').innerHTML=screens(rp).map((_,i)=>'<i class="'+(i===ri?'on':'')+'"></i>').join('');
+  if(flash&&!reduce){scr.classList.remove('flash');void scr.offsetWidth;scr.classList.add('flash')}};
+const select=(id,flash)=>{const p=byId[id];if(!p)return;rp=p;ri=0;
+  $$('button',plist).forEach(b=>b.setAttribute('aria-selected',b.dataset.sel===id));
+  pst.style.setProperty('--tint',p.tint);show(flash);
+  $('#cl').textContent='$ flutter run -t '+p.file+'   launched · '+screens(p).length+' screen'+(screens(p).length>1?'s':'')+' · press r to hot reload';
+  pinfo.innerHTML='<div><p class="f">'+esc(p.file)+'</p><h3>'+esc(p.name)+'</h3><p class="kd">'+esc(p.kind)+'</p><p class="one">'+esc(p.one)+'</p><p class="lk">'+linksH(p)+'</p></div><div><h4>// what I built</h4><ul>'+p.pts.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div><div><h4>// stack</h4><p class="tags">'+p.stack.map(t=>'<span>'+esc(t)+'</span>').join('')+'</p><p class="ctx">// '+esc(p.ctx)+'</p></div>'};
+const hot=d=>{const n=screens(rp).length;ri=(ri+(d||1)+n)%n;show(true);const ms=160+Math.round(Math.random()*240);$('#cl').textContent='Performing hot reload... Reloaded 1 of 642 libraries in '+ms+'ms · screen '+(ri+1)+' of '+n};
+const run=id=>{select(id,true);document.getElementById('assets').scrollIntoView({behavior:reduce?'auto':'smooth'})};
+plist.addEventListener('click',e=>{const b=e.target.closest('[data-sel]');if(b)select(b.dataset.sel,true)});
+plist.addEventListener('keydown',e=>{if(!/Arrow(Down|Up|Left|Right)/.test(e.key))return;const v=$$('button:not([hidden])',plist),i=v.findIndex(b=>b.dataset.sel===rp.id),n=v[(i+(/Down|Right/.test(e.key)?1:-1)+v.length)%v.length];if(n){select(n.dataset.sel,true);n.focus();e.preventDefault()}});
+$('#rk').addEventListener('click',()=>hot(1));$('#nx').addEventListener('click',()=>hot(1));$('#pv').addEventListener('click',()=>hot(-1));
+$('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;$$('#flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  let first=null;$$('button',plist).forEach(x=>{const ok=f==='all'||x.dataset.c.split(' ').includes(f);x.hidden=!ok;if(ok&&!first)first=x});
+  const curOk=!$('[data-sel="'+rp.id+'"]',plist).hidden;if(!curOk&&first)select(first.dataset.sel,true)});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='r')hot(1)});
+document.addEventListener('click',e=>{const r=e.target.closest('[data-run]');if(r)run(r.dataset.run)});
+select('dalan',false);
+
+/* ---------- terminal ---------- */
+const tout=$('#tout'),tin=$('#tin');
+const say=h=>{const d=document.createElement('div');d.innerHTML=h;tout.appendChild(d);tout.scrollTop=tout.scrollHeight};
+const cb=c=>'<button type="button" class="cb" data-cmd="'+esc(c)+'">'+esc(c)+'</button>';
+const goto=id=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
+const CM={
+  help:()=>'available: '+['whoami','projects','run dalan','skills','cv','contact','neofetch','clear'].map(cb).join('  '),
+  whoami:()=>'Farhan Mahmud. Flutter and full-stack developer in Dhaka. App Developer at PulseTech Ltd, open to freelance work.',
+  projects:()=>P.map(p=>cb('run '+p.id)+'  <span class="m">'+esc(p.kind)+'</span>').join('\n'),
+  skills:()=>{goto('deps');return 'flutter dart getx provider riverpod firebase node express react typescript three.js sqlite mongodb turso stripe'},
+  contact:()=>'email     <a href="mailto:mahmudkhanfarhan2001@gmail.com">mahmudkhanfarhan2001@gmail.com</a>\nwhatsapp  <a href="https://wa.me/8801856406497">+880 1856 406497</a>\nlinkedin  <a href="https://www.linkedin.com/in/farhan-mahmud2001">farhan-mahmud2001</a>\nfiverr    <a href="https://www.fiverr.com/farhan_mahmud26">farhan_mahmud26</a>',
+  cv:()=>'Farhan Mahmud CV (PDF): <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener">download</a> · <a href="https://drive.google.com/file/d/1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe/view?usp=sharing" target="_blank" rel="noopener">view on Google Drive</a>',
+  hire:()=>{$('#n1').focus();return 'Fill in the prompts above, then send --email or send --whatsapp.'},
+  neofetch:()=>'<span class="r">███████ ███    ███\n██      ████  ████\n█████   ██ ████ ██\n██      ██  ██  ██\n██      ██      ██</span>\n<span class="g">farhan</span>@dhaka\nrole     App Developer @ PulseTech Ltd\nshell    Flutter, Dart, Node.js, React\npackages 15+ apps and business systems\naward    MillionX 2025, EdTech champion\nstatus   open to freelance work',
+  clear:()=>{tout.innerHTML='';return ''},
+  date:()=>new Date().toString(),
+};
+const exec=raw=>{raw=raw.trim();say('<span class="g">guest@farhan</span>:<span class="ty">~</span>$ '+esc(raw));if(!raw)return;
+  const [c,...a]=raw.split(/\s+/);
+  if(c==='run'){const p=P.find(p=>p.id===(a[0]||'').toLowerCase());if(p){run(p.id);say('launched '+esc(p.name))}else say('run: which one? try '+cb('projects'));return}
+  if(c==='sudo'){say('Permission denied. Try '+cb('hire')+' instead.');return}
+  const f=CM[c.toLowerCase()];const o=f?f(a):'command not found: '+esc(c)+'. try '+cb('help');if(o)say(o)};
+tin.addEventListener('keydown',e=>{if(e.key==='Enter'){exec(tin.value);tin.value=''}});
+tout.addEventListener('click',e=>{const b=e.target.closest('[data-cmd]');if(b)exec(b.dataset.cmd)});
+say('Last login: '+new Date().toDateString()+' on ttys001\nType '+cb('help')+', or try '+cb('neofetch')+' and '+cb('run dalan')+'.');
+
+/* ---------- request ---------- */
+const F=$('#of'),R=$('#rc'),KEY='fm-ticket-v1';
+const day=new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+const read=()=>({need:$$('input[name=need]:checked',F).map(i=>i.value),tl:($('input[name=tl]:checked',F)||{}).value||'',bg:($('input[name=bg]:checked',F)||{}).value||'',name:$('#f-name').value.trim(),reach:$('#f-reach').value.trim(),note:$('#f-note').value.trim()});
+const plain=s=>['Project request for Farhan Mahmud ('+day+')','','Need: '+(s.need.join(', ')||'not chosen yet'),'Timeline: '+(s.tl||'not chosen yet'),'Budget: '+(s.bg||'not chosen yet'),'Name: '+(s.name||'-'),'Contact: '+(s.reach||'-'),'','About the project:',s.note||'-'].join('\n');
+const render=()=>{const s=read(),v=x=>x?'<span class="st">'+esc(x)+'</span>':'<span class="m">-</span>';
+  R.innerHTML='<span class="m"># request.txt · '+esc(day)+'</span>\n<span class="ty">to</span>:       Farhan Mahmud\n<span class="ty">need</span>:     '+(s.need.length?s.need.map(n=>'<span class="st">'+esc(n)+'</span>').join(', '):'<span class="m">pick at least one</span>')+'\n<span class="ty">timeline</span>: '+v(s.tl)+'\n<span class="ty">budget</span>:   '+v(s.bg)+'\n<span class="ty">from</span>:     '+v(s.name)+'\n<span class="ty">reach</span>:    '+v(s.reach)+'\n<span class="ty">about</span>: |\n  '+(s.note?esc(s.note).replace(/\n/g,'\n  '):'<span class="m">who is it for, and what should it do?</span>');
+  const t=plain(s);$('#a-mail').href='mailto:mahmudkhanfarhan2001@gmail.com?subject='+encodeURIComponent('Project request: '+(s.need.join(', ')||'new project'))+'&body='+encodeURIComponent(t);$('#a-wa').href='https://wa.me/8801856406497?text='+encodeURIComponent(t);
+  try{localStorage.setItem(KEY,JSON.stringify(s))}catch(_){}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){$$('input[name=need]',F).forEach(i=>{i.checked=(s.need||[]).includes(i.value)});$$('input[name=tl],input[name=bg]',F).forEach(i=>{i.checked=i.value===s[i.name]});$('#f-name').value=s.name||'';$('#f-reach').value=s.reach||'';$('#f-note').value=s.note||''}}catch(_){}
+F.addEventListener('input',render);F.addEventListener('change',render);F.addEventListener('submit',e=>e.preventDefault());render();
+$('#a-cp').addEventListener('click',()=>{const st=$('#cp-s');try{navigator.clipboard.writeText(plain(read())).then(()=>{st.textContent='✓ copied'},()=>{st.textContent='copy blocked here: use send --email'})}catch(_){st.textContent='copy blocked here: use send --email'}});
+}
+</script>
 </body>
 </html>
