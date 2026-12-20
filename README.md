@@ -17,4 +17,4 @@ Then visit http://localhost:8000
 Works the same on Netlify or Vercel: drag the folder in, no settings needed.
 
 ## Update your CV link
-Search `index.html` for `1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe` and replace it with a new Google Drive file id.
+Search `index.html` for `14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE` and replace it with a new Google Drive file id.

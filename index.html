@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Farhan Mahmud Portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Farhan Mahmud, a Flutter app developer in Dhaka who builds mobile apps, web apps, POS and ERP software. His portrait is drawn from scrolling Dart code with a lens that reveals the photo, and the whole page runs as a build: a pinned progress bar moves through dependencies, compiling, assets, tests, linking and deploy as you scroll; a project player boots each app on a device with hot reload. Black, warm white and red, like a terminal.">
-<meta name="description" content="Farhan Mahmud is a Flutter app developer in Dhaka building mobile apps, web apps, POS systems and ERP software.">
+<title>Farhan Mahmud, Software Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Farhan Mahmud, a software engineer in Dhaka who builds mobile apps, web apps, POS and ERP software. His portrait is drawn from scrolling source code with a lens that reveals the photo, and the whole page runs as a build: a pinned progress bar moves through dependencies, compiling, assets, tests, linking and deploy as you scroll; a project player boots each project on a device with hot reload. Black, warm white and red, like a terminal.">
+<meta name="description" content="Farhan Mahmud is a software engineer in Dhaka building mobile apps, web apps, POS systems and ERP software.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -52,10 +52,10 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 </style>
 <header class="bar"><div class="bi">
   <a class="brand" href="#top"><i>FM</i>farhan</a>
-  <span class="cmd">$ <b>flutter build farhan --release</b> <span id="stg">· resolving</span></span>
+  <span class="cmd">$ <b>git push origin main</b> <span class="m">→ release pipeline</span> <span id="stg">· resolving</span></span>
   <nav class="stages" id="stages" aria-label="Build stages"><a href="#deps">deps</a><a href="#compile">compile</a><a href="#assets">assets</a><a href="#tests">tests</a><a href="#link">link</a><a href="#deploy">deploy</a></nav>
   <span class="pct" id="pct">0%</span>
-  <a class="cvb" href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CV</span></a><a class="hire" href="#deploy">Hire me</a>
+  <a class="cvb" href="https://drive.google.com/uc?export=download&amp;id=14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CV</span></a><a class="hire" href="#deploy">Hire me</a>
 </div><div class="prog"><i id="prog"></i></div></header>
 
 <style>
@@ -70,7 +70,7 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 .boot b{color:var(--ok);font-weight:500}
 .name{font-size:clamp(64px,10.5vw,168px);line-height:.84;letter-spacing:-.06em;text-shadow:0 0 40px #0b0b0c}
 .name span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--fg)}
-.pitch{margin-top:26px;max-width:30ch;font:600 clamp(21px,2.3vw,28px)/1.3 "Inter Tight",sans-serif}
+.pitch{margin-top:26px;max-width:34ch;font:600 clamp(21px,2.3vw,28px)/1.3 "Inter Tight",sans-serif}
 .pitch em{font-style:normal;color:var(--red)}
 .lede{margin-top:14px;max-width:52ch;color:var(--mute);font-size:17px}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
@@ -84,13 +84,13 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 </style>
 <section class="hero" id="top">
   <figure class="pt" id="pt"><img src="img/me.webp" alt="Portrait of Farhan Mahmud" width="800" height="1000" id="ptimg"><canvas id="cv" aria-hidden="true"></canvas></figure>
-  <p class="hint"><b>portrait.dart</b> · hover to decompile</p>
+  <p class="hint"><b>engineer.ts</b> · hover to decompile</p>
   <div class="hc"><div>
-    <p class="boot">› Launching lib/main.dart in release mode...<br><b>✓</b> Built in Dhaka, Bangladesh</p>
+    <p class="boot">$ ./deploy --env=production --engineer=farhan<br><b>✓</b> Software Engineer · engineered in Dhaka, Bangladesh</p>
     <h1 class="name">Farhan<span>Mahmud</span></h1>
-    <p class="pitch">I turn ideas into <em>apps people use</em> and systems businesses run on.</p>
-    <p class="lede">Flutter and full-stack developer. Mobile apps, web apps, POS and ERP software, designed, built and shipped by one person. By day, App Developer at PulseTech Ltd on the MedBox app suite and MediPOS.</p>
-    <div class="ctas"><a class="btn red" href="#deploy">./start-a-project</a><a class="btn" href="#assets">▶ run my projects</a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> download cv.pdf</a></div>
+    <p class="pitch">I build <em>software that holds up in the real world</em>, for the people who use it every day and the businesses that can't afford downtime.</p>
+    <p class="lede">Software engineer building mobile apps, web apps, POS and ERP systems end to end: architecture, code, testing and deployment. By day I build the MedBox app suite and MediPOS at PulseTech Ltd.</p>
+    <div class="ctas"><a class="btn red" href="#deploy">./start-a-project</a><a class="btn" href="#assets">▶ run my projects</a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> download cv.pdf</a></div>
     <p class="facts"><span><b>3</b> companies shipped for</span><span><b>15+</b> apps and systems</span><span><b>MillionX 2025</b> EdTech champion</span></p>
   </div></div>
 </section>
@@ -143,7 +143,7 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 @media(max-width:560px){.svc,.route{grid-template-columns:1fr}}
 </style>
 <section class="band" id="compile" data-stage="compiling services" style="background:linear-gradient(180deg,var(--bg),#0f0f11)"><div class="wrap">
-  <div class="stage-h"><div><p class="log">[2/6] Compiling lib/services/...<br><b>✓</b> 4 targets compiled</p><h2>What I build</h2></div><p class="lede">Four kinds of software, one developer from the first screen to the release. Each target lists work already shipped: tap a name to run it.</p></div>
+  <div class="stage-h"><div><p class="log">[2/6] Compiling lib/services/...<br><b>✓</b> 4 targets compiled</p><h2>What I build</h2></div><p class="lede">Four kinds of software, one engineer from the first design to production. Each target lists work already shipped: tap a name to run it.</p></div>
   <div class="svc">
     <article class="sv"><p class="f"><b>✓</b> mobile_apps.dart</p><h3>Mobile apps</h3><p>Android and iOS apps in Flutter, from Figma screens to a store release.</p><ul><li>Flutter, GetX, Provider, Riverpod</li><li>Firebase or your own REST API</li><li>Login, payments, maps, charts</li><li>Google Play release and updates</li></ul><p class="pr">shipped:<br><button class="chip" data-run="bazar">Bazar Lens</button><button class="chip" data-run="ovipray">Ovipray</button><button class="chip" data-run="ilynk">ILYNK</button></p></article>
     <article class="sv"><p class="f"><b>✓</b> web_apps.js</p><h3>Web apps and websites</h3><p>Business websites and web apps that load fast and are easy to run.</p><ul><li>React, Vite, Tailwind CSS</li><li>Node.js and Express APIs</li><li>SQLite, MongoDB, Turso, Firestore</li><li>Vercel hosting, 3D with Three.js</li></ul><p class="pr">shipped:<br><button class="chip" data-run="smarttag">SmartTag</button><button class="chip" data-run="stillwater">Stillwater</button></p></article>
@@ -154,9 +154,11 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 </div></section>
 
 <style>
-.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.flt button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--pan);cursor:pointer;font:500 13px/1 "JetBrains Mono",monospace}
-.flt button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.flt{display:inline-flex;flex-wrap:wrap;gap:4px;margin-bottom:18px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--pan)}
+.flt button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:0;border-radius:9px;background:none;color:var(--mute);cursor:pointer;font:600 14px/1 Inter,sans-serif;white-space:nowrap;transition:background .15s,color .15s}.flt button:hover{color:var(--fg)}.flt i{font:500 12px/1 "JetBrains Mono",monospace;font-style:normal;padding:3px 6px;border-radius:5px;background:var(--bg);color:var(--mute)}.flt button[aria-pressed=true] i{background:rgba(255,68,51,.18);color:var(--red)}
+.plist [hidden],.pgh[hidden]{display:none!important}.flt button{flex:none}
+.pgh{margin:0;padding:16px 18px 8px;font:12.5px/1 "JetBrains Mono",monospace;color:var(--mute);border-bottom:1px solid var(--line)}.pgh b{color:var(--red);font-weight:500}
+.flt button[aria-pressed=true]{background:var(--bg);color:var(--fg);box-shadow:0 0 0 1px var(--line)}
 .player{display:grid;grid-template-columns:270px minmax(0,1fr) 350px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--pan)}
 .plist{display:flex;flex-direction:column;border-right:1px solid var(--line);overflow:auto;max-height:700px}
 .plist button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;align-items:center;width:100%;padding:14px 18px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;transition:background .15s}
@@ -196,17 +198,17 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 .ctx{margin-top:12px;font:13px/1.5 "JetBrains Mono",monospace;color:var(--mute)}
 .ill{position:absolute;left:12px;bottom:12px;padding:3px 8px;border-radius:5px;background:rgba(0,0,0,.7);font:12.5px/1.4 "JetBrains Mono",monospace;color:var(--mute)}
 @media(max-width:1180px){.player{grid-template-columns:250px minmax(0,1fr)}.pinfo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 36px;border-left:0;border-top:1px solid var(--line);max-height:none}}
-@media(max-width:760px){.player{grid-template-columns:1fr}.plist{flex-direction:row;max-height:none;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}.plist button{flex:none;width:auto;min-width:160px;border-bottom:0;border-right:1px solid var(--line);scroll-snap-align:start}.plist button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--red)}.sbox{min-height:0;padding:22px 14px 6px}.scr.ph{height:min(460px,60svh)}.pinfo{display:flex}}
+@media(max-width:760px){.pgh{display:none}.flt{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%}.player{grid-template-columns:1fr}.plist{flex-direction:row;max-height:none;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}.plist button{flex:none;width:auto;min-width:160px;border-bottom:0;border-right:1px solid var(--line);scroll-snap-align:start}.plist button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--red)}.sbox{min-height:0;padding:22px 14px 6px}.scr.ph{height:min(460px,60svh)}.pinfo{display:flex}}
 </style>
 <section class="band" id="assets" data-stage="building assets"><div class="wrap">
   <div class="stage-h"><div><p class="log">[3/6] Building assets: projects/...<br><b>✓</b> 11 builds packaged</p><h2>Selected work</h2></div><p class="lede">Pick a build to boot it on the device, then hit the red key, or press <b class="mono">r</b>, to hot reload through its real screens.</p></div>
-  <div class="flt" id="flt"><button type="button" data-f="all" aria-pressed="true">--all</button><button type="button" data-f="mobile" aria-pressed="false">--mobile</button><button type="button" data-f="web" aria-pressed="false">--web</button><button type="button" data-f="erp" aria-pressed="false">--pos-erp</button></div>
+  <div class="flt" id="flt" role="group" aria-label="Filter projects by category"><button type="button" data-f="all" aria-pressed="true">All<i id="n-all"></i></button><button type="button" data-f="mobile" aria-pressed="false">Mobile apps<i id="n-mobile"></i></button><button type="button" data-f="biz" aria-pressed="false">POS and ERP<i id="n-biz"></i></button><button type="button" data-f="web" aria-pressed="false">Web apps<i id="n-web"></i></button><button type="button" data-f="game" aria-pressed="false">Games<i id="n-game"></i></button></div>
   <div class="player">
     <div class="plist" id="plist" role="tablist" aria-label="Projects"></div>
     <div class="pstage" id="pstage">
       <div class="sbox"><div class="scr" id="scr"></div></div>
       <div class="pctl"><button type="button" class="nb" id="pv" aria-label="Previous screen">‹</button><button class="rk" type="button" id="rk" aria-label="Hot reload to the next screen"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z" fill="currentColor"/></svg></button><button type="button" class="nb" id="nx" aria-label="Next screen">›</button><div class="dots" id="dots"></div></div>
-      <p class="cl" id="cl">$ flutter run</p>
+      <p class="cl" id="cl">$ ./run --preview</p>
     </div>
     <div class="pinfo" id="pinfo" aria-live="polite"></div>
   </div>
@@ -229,7 +231,7 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
   <div class="stage-h"><div><p class="log">[4/6] Running tests...<br><b>✓</b> all passed</p><h2>Proof it works</h2></div><p class="lede">Achievements and credentials, written as the test suite they are.</p></div>
   <div class="tests">
     <div class="tr big"><span class="ps">PASS</span><p><b>Champion, EdTech category</b><span>MillionX Bangladesh, National AI Innovation Hackathon 2025</span></p><span class="ms">2025</span></div>
-    <div class="tr"><span class="ps">PASS</span><p><b>Ships in production at a company</b><span>App Developer at PulseTech Ltd: MedBox customer, operations and delivery apps, and MediPOS</span></p><span class="ms">Jul 2026</span></div>
+    <div class="tr"><span class="ps">PASS</span><p><b>Ships in production at a company</b><span>At PulseTech Ltd: the MedBox customer, operations and delivery apps, and MediPOS</span></p><span class="ms">Jul 2026</span></div>
     <div class="tr"><span class="ps">PASS</span><p><b>Holds a CS degree</b><span>B.Sc. in Computer Science and Engineering, Daffodil International University, CGPA 3.50 of 4.00</span></p><span class="ms">Jan 2026</span></div>
     <div class="tr"><span class="ps">PASS</span><p><b>Works across the whole stack</b><span>Flutter apps plus Node.js, Express and React systems with their own databases</span></p><span class="ms">15+ builds</span></div>
     <div class="tr"><span class="ps">PASS</span><p><b>Handles money safely</b><span>Stripe Connect payouts, payment gateways, bKash and Nagad, double-entry accounting</span></p><span class="ms">4 projects</span></div>
@@ -255,7 +257,7 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 <section class="band" id="link" data-stage="linking experience"><div class="wrap">
   <div class="stage-h"><div><p class="log">[5/6] Linking experience...<br>$ git log --graph --oneline career</p><h2>Where I've worked</h2></div><p class="lede">Three companies in eighteen months, each one a step up in scale and responsibility.</p></div>
   <ol class="gl">
-    <li class="hd"><p class="when"><b>HEAD → main</b><br>Jul 2026 to now</p><div><h3>App Developer, PulseTech Ltd</h3><p class="at">Full-time, Tejgaon, Dhaka</p><ul><li>Ship new features across the MedBox app suite: the customer, operations and delivery apps.</li><li>Updated the UI and improved existing features of MediPOS.</li><li>Build responsive screens from Figma designs, fix UI issues and improve performance.</li><li>Integrate REST APIs with structured state management and reusable widgets, in Git with the team.</li></ul></div></li>
+    <li class="hd"><p class="when"><b>HEAD → main</b><br>Jul 2026 to now</p><div><h3>Software Engineer, PulseTech Ltd</h3><p class="at">Full-time, Tejgaon, Dhaka</p><ul><li>Ship new features across the MedBox app suite: the customer, operations and delivery apps.</li><li>Updated the UI and improved existing features of MediPOS.</li><li>Build responsive screens from Figma designs, fix UI issues and improve performance.</li><li>Integrate REST APIs with structured state management and reusable widgets, in Git with the team.</li></ul></div></li>
     <li><p class="when">Jan to Jul 2026</p><div><h3>Flutter Developer, Ovipray</h3><p class="at">Remote, Dhaka</p><ul><li>Developed a Learning Management System app in Flutter for the Bengali market.</li><li>Built course listing, enrollment and video lessons on REST APIs.</li><li>Added OTP flows, JWT token refresh and secure storage on a GetX architecture.</li></ul></div></li>
     <li class="edu"><p class="when"><b class="tg">tag: graduated</b><br>Jan 2026</p><div><h3>B.Sc. in Computer Science and Engineering</h3><p class="at">Daffodil International University, Dhaka. CGPA 3.50 of 4.00</p></div></li>
     <li><p class="when">Jul to Dec 2025</p><div><h3>Flutter Developer, Arklab AI</h3><p class="at">6-month contract, remote</p><ul><li>Developed a marketplace app for listing and buying goods and services.</li><li>Built listing, detail and profile screens.</li><li>Integrated a payment gateway for secure buyer and seller transactions.</li></ul></div></li>
@@ -293,7 +295,7 @@ textarea.inp{resize:vertical}
 </style>
 <section class="band" id="deploy" data-stage="deploying"><div class="wrap">
   <div class="stage-h"><div><p class="log">[6/6] Deploying...</p><h2>Ship your project with me</h2></div><p class="lede">Answer a few prompts. Your request writes itself on the right, ready to send by email or WhatsApp.</p></div>
-  <p class="ok"><b>✓ Build succeeded.</b> farhan-release.apk is ready to hire. <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener" style="margin-left:auto;color:var(--fg);font-weight:700">↓ download CV</a> <a href="https://drive.google.com/file/d/1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe/view?usp=sharing" target="_blank" rel="noopener" style="color:var(--mute)">view</a></p>
+  <p class="ok"><b>✓ Pipeline passed.</b> farhan@v2026.12 is deployed to production and ready to hire. <a href="https://drive.google.com/uc?export=download&amp;id=14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE" target="_blank" rel="noopener" style="margin-left:auto;color:var(--fg);font-weight:700">↓ download CV</a> <a href="https://drive.google.com/file/d/14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE/view?usp=sharing" target="_blank" rel="noopener" style="color:var(--mute)">view</a></p>
   <div class="cg">
     <form id="of" novalidate>
       <fieldset class="q"><legend>What do you need?</legend><div class="opts">
@@ -329,7 +331,7 @@ textarea.inp{resize:vertical}
 .fw{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;max-width:1240px;margin:0 auto}
 .foot a{color:var(--fg)}
 </style>
-<footer class="foot"><div class="fw"><span>email <a href="mailto:mahmudkhanfarhan2001@gmail.com">mahmudkhanfarhan2001@gmail.com</a> · phone <a href="tel:+8801856406497">+880 1856 406497</a> · <a href="https://www.fiverr.com/farhan_mahmud26">fiverr</a> · <a href="https://www.linkedin.com/in/farhan-mahmud2001">linkedin</a> · <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener">download cv</a></span><span>© 2026 Farhan Mahmud · exit code 0</span></div></footer>
+<footer class="foot"><div class="fw"><span>email <a href="mailto:mahmudkhanfarhan2001@gmail.com">mahmudkhanfarhan2001@gmail.com</a> · phone <a href="tel:+8801856406497">+880 1856 406497</a> · <a href="https://www.fiverr.com/farhan_mahmud26">fiverr</a> · <a href="https://www.linkedin.com/in/farhan-mahmud2001">linkedin</a> · <a href="https://drive.google.com/uc?export=download&amp;id=14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE" target="_blank" rel="noopener">download cv</a></span><span>© 2026 Farhan Mahmud · exit code 0</span></div></footer>
 
 
 <script>
@@ -339,7 +341,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* ---------- code portrait ---------- */
-const SRC="class Farhan extends StatelessWidget{@override Widget build(BuildContext c)=>Developer(role:'Flutter',stack:[Flutter,Dart,Node,React],builds:['apps','web','POS','ERP'],based:'Dhaka',award:'MillionX 2025',status:Status.openToWork);} final router=GoRouter(routes:[home,work,hire]); Future<void> ship() async{await build();await test();await deploy();} ";
+const SRC="class SoftwareEngineer implements Builder { name='Farhan Mahmud'; stack=['Flutter','Node.js','React','TypeScript','SQL']; ships=['mobile','web','POS','ERP']; based='Dhaka'; award='MillionX 2025'; async deliver(spec){ const plan=design(spec); await build(plan); await test(); return deploy(plan); } } export default new SoftwareEngineer(); ";
 const GL="01{}<>/;=#*+";
 const pt=$('#pt'),cv=$('#cv'),photo=$('#ptimg');
 let lum=null,cols=0,rows=0,cw=0,ch=0,off=0,lens=null,W=0,H=0,dpr=1,crop=[0,0,1,1],vis=true;
@@ -389,13 +391,13 @@ const pio=new IntersectionObserver(es=>{vis=es[0].isIntersecting});pio.observe(p
 const stg=$('#stg'),pct=$('#pct'),prog=$('#prog'),secs=$$('[data-stage]'),links=$$('#stages a');
 const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-innerHeight,p=max>0?Math.min(100,Math.round(scrollY/max*100)):100;pct.textContent=p+'%';prog.style.width=p+'%';
   let curI=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)curI=i});
-  stg.textContent=p>=99?'· ✓ build succeeded':curI<0?'· starting':'· '+secs[curI].dataset.stage+'...';
+  stg.textContent=p>=99?'· ✓ deployed to production':curI<0?'· starting':'· '+secs[curI].dataset.stage+'...';
   links.forEach((a,i)=>{a.classList.toggle('on',i===curI);a.classList.toggle('done',i<curI||p>=99)})};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* ---------- projects ---------- */
 const P=[
-{id:'dalan',file:'dalan_erp/',name:'Dalan',kind:'Real estate ERP, web',cats:['web','erp'],w:'w2',tint:'#0e4a37',type:'web',shots:['dalan-dashboard','dalan-projects','dalan-kpis'],
+{id:'dalan',file:'dalan_erp/',name:'Dalan',kind:'Real estate ERP',cats:['biz'],w:'w2',tint:'#0e4a37',type:'web',shots:['dalan-dashboard','dalan-projects','dalan-kpis'],
  one:'A full ERP for Bangladeshi real estate developers, from landowner deals to money receipts.',stack:['Node.js','Express','React','Vite','Tailwind CSS','Recharts','SQLite'],
  pts:['Projects and flats, landowner joint ventures, CRM, bookings with installment schedules, and money receipts.','Double-entry accounting, construction, procurement, and HR and payroll modules.','Role-based access for six user roles.','A dashboard of sales, collections, receivables and project progress, drawn with Recharts.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
 {id:'bazar',file:'bazar_lens.apk',name:'Bazar Lens',kind:'Grocery price tracker, Android',cats:['mobile'],tint:'#0e5a3a',type:'promo',shots:['bazar-1','bazar-2','bazar-3','bazar-4','bazar-5','bazar-6'],
@@ -407,13 +409,13 @@ const P=[
 {id:'ilynk',file:'ilynk.apk',name:'ILYNK',kind:'Dual-role marketplace',cats:['mobile'],tint:'#272b63',type:'mob',shots:['ilynk-1','ilynk-2','ilynk-3','ilynk-4'],
  one:'A marketplace where service providers, product sellers and clients meet, with Stripe Connect payouts.',stack:['Flutter','Firebase','Cloud Functions','Stripe Connect','GetX'],
  pts:['A dual-role marketplace for service providers, product sellers and clients.','User authentication and Stripe Connect payments with commissions and payouts.','Firebase Cloud Functions for server-side logic, and GetX for application state.'],ctx:'Private client build.',links:[]},
-{id:'bhoj',file:'bhoj_pos/',name:'Bhoj',kind:'Restaurant POS, web',cats:['web','erp'],tint:'#5a3d14',type:'web',shots:['bhoj-floor','bhoj-menu'],
+{id:'bhoj',file:'bhoj_pos/',name:'Bhoj',kind:'Restaurant POS',cats:['biz'],tint:'#5a3d14',type:'web',shots:['bhoj-floor','bhoj-menu'],
  one:'A restaurant POS for Bangladesh: table floor, kitchen tickets, bKash and Nagad, 80mm receipts.',stack:['Node.js','SQLite','JavaScript'],
  pts:['BDT pricing, VAT and service charge; bKash, Nagad, card and cash payments.','Kitchen order tickets (KOT), a kitchen display and 80mm thermal receipts.','PIN-based staff login with server-enforced role permissions, lockout after failed attempts and a per-order audit trail.','Customer QR ordering for dine-in tables, takeaway and home delivery.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
-{id:'curaline',file:'curaline/',name:'Curaline',kind:'Hospital POS and doctor serials, web',cats:['web','erp'],tint:'#16584a',type:'web',shots:['curaline-portal'],
+{id:'curaline',file:'curaline/',name:'Curaline',kind:'Hospital POS and doctor serials',cats:['biz'],tint:'#16584a',type:'web',shots:['curaline-portal'],
  one:'A white-label hospital system for doctor serials, live queues, billing and pharmacy stock.',stack:['Node.js','JavaScript','HTML and CSS','Zero dependencies'],
  pts:['Doctor serial booking, live queue tracking and a waiting-room token display.','Billing, pharmacy stock and reports, built on Node.js with zero npm dependencies.','A patient portal for online booking with booking codes, live wait estimates, and abuse limits per device and phone number.'],ctx:'Private build. A live walkthrough is available on request.',links:[]},
-{id:'smarttag',file:'smarttag/',name:'SmartTag',kind:'QR lost and found service, web',cats:['web'],w:'w2',tint:'#10243b',type:'web',shots:['smarttag-1','smart-m'],
+{id:'smarttag',file:'smarttag/',name:'SmartTag',kind:'QR lost and found web app',cats:['web'],w:'w2',tint:'#10243b',type:'web',shots:['smarttag-1','smart-m'],
  one:'Owners print QR stickers; whoever finds a lost item scans it to call, WhatsApp or message the owner.',stack:['Express.js','Turso','SQLite','Vercel'],
  pts:['Owners create branded QR stickers; finders scan them to call, WhatsApp or message the owner with their location.','Editable contact details that update every printed tag, per-item privacy controls, a lost-mode alert and admin approval for new accounts.','Serverless on Vercel with a Turso database, and a local SQLite fallback for zero-setup development.'],ctx:'Live and open to try.',links:[['Live site','https://smarttag-bd.vercel.app']]},
 {id:'hosp',file:'hospital.apk',name:'Hospital Management',kind:'Patient and doctor care app',cats:['mobile'],tint:'#164c66',type:'mob',shots:['hosp-1','hosp-2','hosp-3','hosp-4'],
@@ -425,9 +427,9 @@ const P=[
 {id:'postfeed',file:'postfeed.apk',name:'PostFeed',kind:'Image sharing app and API',cats:['mobile'],tint:'#243238',type:'mob',shots:['post-1','post-2','post-3'],
  one:'A photo feed with uploads, captions and editing, running on my own Express and MongoDB backend.',stack:['Flutter','Node.js','Express','MongoDB','GetX'],
  pts:['Post creation, image uploads, captions and a dynamic feed.','A RESTful Express backend with CRUD endpoints for posts.','Image upload with Multer, MongoDB for persistence and cloud image storage.','Editing and deleting captions and posts.'],ctx:'Demo available on request.',links:[]},
-{id:'stillwater',file:'stillwater/',name:'Stillwater',kind:'3D virtual aquarium, web',cats:['web'],w:'w3',tint:'#0b2a30',type:'scene',shots:['stillwater-1'],
+{id:'stillwater',file:'stillwater/',name:'Stillwater',kind:'3D simulation game, browser',cats:['game'],w:'w3',tint:'#0b2a30',type:'scene',shots:['stillwater-1'],
  one:'A browser aquarium that runs on the real clock: fish grow over days, get hungry, sleep, breed and fall ill if neglected.',stack:['React','TypeScript','Three.js (R3F)','Zustand','Vite'],
- pts:['A 3D aquarium simulation that follows the real clock: fish grow, get hungry, sleep, breed and fall ill if neglected.','Aquascaping, water care, a photo mode with 4K export, synthesized sound, and graphics that adapt to the frame rate.','Works offline after the first visit, with progress saved in the browser. Published on itch.io and Vercel.'],ctx:'Live and playable in the browser.',links:[['Play it','https://stillwater-gold.vercel.app'],['itch.io','https://farhan2001.itch.io/stillwater']]}
+ pts:['A 3D aquarium simulation that follows the real clock: fish grow, get hungry, sleep, breed and fall ill if neglected.','Aquascaping, water care, a photo mode with 4K export, synthesized sound, and graphics that adapt to the frame rate.','Works offline after the first visit, with progress saved in the browser. Published on itch.io and Vercel.'],ctx:'A browser game, playable now on Vercel and itch.io.',links:[['Play it','https://stillwater-gold.vercel.app'],['itch.io','https://farhan2001.itch.io/stillwater']]}
 ];
 const byId=Object.fromEntries(P.map(p=>[p.id,p]));
 const bazarArt='<svg viewBox="0 0 180 390" aria-hidden="true"><rect width="180" height="390" fill="#eef1e6"/><g stroke="#fff" stroke-width="12" fill="none"><path d="M-10 120 200 90M60 -10 90 400M-10 260 200 300M140 -10 120 400"/></g><g fill="#dfe5d3"><rect x="10" y="50" width="40" height="40" rx="6"/><rect x="100" y="140" width="50" height="70" rx="6"/><rect x="10" y="150" width="60" height="60" rx="6"/></g><rect width="180" height="40" fill="#fff"/><text x="14" y="26" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#1d2a12">Bazar Lens</text><g font-family="Inter,sans-serif" font-weight="700" font-size="13"><g transform="translate(28 96)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#1d2a12"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 62</text></g><g transform="translate(108 118)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#e5261b"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 58</text></g><g transform="translate(40 232)"><rect x="-4" y="-17" width="56" height="24" rx="12" fill="#1d2a12"/><text x="24" y="0" text-anchor="middle" fill="#fff">৳ 65</text></g></g><rect x="8" y="276" width="164" height="104" rx="16" fill="#fff"/><text x="22" y="302" font-family="Inter,sans-serif" font-weight="700" font-size="14" fill="#1d2a12">Rice, 1 kg</text><text x="22" y="322" font-family="Inter,sans-serif" font-size="12.5" fill="#59616a">Lowest nearby</text><rect x="22" y="334" width="136" height="8" rx="4" fill="#e6eadc"/><rect x="22" y="334" width="60" height="8" rx="4" fill="#e5261b"/><text x="22" y="364" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#1d2a12">৳ 58 to ৳ 65</text></svg>';
@@ -435,7 +437,10 @@ const img=(s,alt,lazy=true)=>'<img src="img/'+s+'.webp" alt="'+esc(alt)+'"'+(laz
 const isPhone=s=>s==='__art'||!/^(dalan|bhoj|curaline|smarttag-1|stillwater)/.test(s);
 const linksH=p=>p.links.length?p.links.map(([t,u])=>'<a href="'+esc(u)+'">'+esc(t)+' ↗</a>').join(''):'<span class="mu">demo on request</span>';
 const plist=$('#plist'),scr=$('#scr'),pst=$('#pstage'),pinfo=$('#pinfo');let rp=P[0],ri=0;
-plist.innerHTML=P.map(p=>'<button type="button" role="tab" aria-selected="false" data-sel="'+p.id+'" data-c="'+p.cats.join(' ')+'"><i class="dot"></i><b>'+esc(p.name)+'</b><small>'+esc(p.file)+'</small></button>').join('');
+const GROUPS=[['mobile','Mobile apps'],['biz','POS and ERP systems'],['web','Web apps'],['game','Games']];
+P.sort((a,b)=>GROUPS.findIndex(g=>g[0]===a.cats[0])-GROUPS.findIndex(g=>g[0]===b.cats[0]));
+plist.innerHTML=GROUPS.map(([g,l])=>{const items=P.filter(p=>p.cats[0]===g);return '<p class="pgh" role="presentation" data-c="'+g+'"><b>//</b> '+l+' · '+items.length+'</p>'+items.map(p=>'<button type="button" role="tab" aria-selected="false" data-sel="'+p.id+'" data-c="'+p.cats.join(' ')+'"><i class="dot"></i><b>'+esc(p.name)+'</b><small>'+esc(p.kind)+'</small></button>').join('')}).join('');
+['all','mobile','biz','web','game'].forEach(f=>{const n=$('#n-'+f);if(n)n.textContent=f==='all'?P.length:P.filter(p=>p.cats[0]===f).length});
 const screens=p=>p.type==='art'?['__art']:p.shots;
 const show=flash=>{const s=screens(rp)[ri];scr.className='scr '+(rp.type==='promo'?'pr':isPhone(s)?'ph':'tb'+(rp.type==='scene'?' wide':''));
   scr.innerHTML=(s==='__art'?bazarArt+'<span class="ill">illustration</span>':img(s,rp.name+' screen '+(ri+1),false));
@@ -444,19 +449,19 @@ const show=flash=>{const s=screens(rp)[ri];scr.className='scr '+(rp.type==='prom
 const select=(id,flash)=>{const p=byId[id];if(!p)return;rp=p;ri=0;
   $$('button',plist).forEach(b=>b.setAttribute('aria-selected',b.dataset.sel===id));
   pst.style.setProperty('--tint',p.tint);show(flash);
-  $('#cl').textContent='$ flutter run -t '+p.file+'   launched · '+screens(p).length+' screen'+(screens(p).length>1?'s':'')+' · press r to hot reload';
+  $('#cl').textContent='$ ./run '+p.file+' --preview   started · '+screens(p).length+' screen'+(screens(p).length>1?'s':'')+' · press r to hot reload';
   pinfo.innerHTML='<div><p class="f">'+esc(p.file)+'</p><h3>'+esc(p.name)+'</h3><p class="kd">'+esc(p.kind)+'</p><p class="one">'+esc(p.one)+'</p><p class="lk">'+linksH(p)+'</p></div><div><h4>// what I built</h4><ul>'+p.pts.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div><div><h4>// stack</h4><p class="tags">'+p.stack.map(t=>'<span>'+esc(t)+'</span>').join('')+'</p><p class="ctx">// '+esc(p.ctx)+'</p></div>'};
-const hot=d=>{const n=screens(rp).length;ri=(ri+(d||1)+n)%n;show(true);const ms=160+Math.round(Math.random()*240);$('#cl').textContent='Performing hot reload... Reloaded 1 of 642 libraries in '+ms+'ms · screen '+(ri+1)+' of '+n};
+const hot=d=>{const n=screens(rp).length;ri=(ri+(d||1)+n)%n;show(true);const ms=160+Math.round(Math.random()*240);$('#cl').textContent='Hot reloading... rebuilt and reloaded in '+ms+'ms · screen '+(ri+1)+' of '+n};
 const run=id=>{select(id,true);document.getElementById('assets').scrollIntoView({behavior:reduce?'auto':'smooth'})};
 plist.addEventListener('click',e=>{const b=e.target.closest('[data-sel]');if(b)select(b.dataset.sel,true)});
 plist.addEventListener('keydown',e=>{if(!/Arrow(Down|Up|Left|Right)/.test(e.key))return;const v=$$('button:not([hidden])',plist),i=v.findIndex(b=>b.dataset.sel===rp.id),n=v[(i+(/Down|Right/.test(e.key)?1:-1)+v.length)%v.length];if(n){select(n.dataset.sel,true);n.focus();e.preventDefault()}});
 $('#rk').addEventListener('click',()=>hot(1));$('#nx').addEventListener('click',()=>hot(1));$('#pv').addEventListener('click',()=>hot(-1));
 $('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;$$('#flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  let first=null;$$('button',plist).forEach(x=>{const ok=f==='all'||x.dataset.c.split(' ').includes(f);x.hidden=!ok;if(ok&&!first)first=x});
+  let first=null;$$('button',plist).forEach(x=>{const ok=f==='all'||x.dataset.c.split(' ').includes(f);x.hidden=!ok;if(ok&&!first)first=x});$$('.pgh',plist).forEach(h=>{h.hidden=f!=='all'&&h.dataset.c!==f});
   const curOk=!$('[data-sel="'+rp.id+'"]',plist).hidden;if(!curOk&&first)select(first.dataset.sel,true)});
 document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='r')hot(1)});
 document.addEventListener('click',e=>{const r=e.target.closest('[data-run]');if(r)run(r.dataset.run)});
-select('dalan',false);
+select(P[0].id,false);
 
 /* ---------- terminal ---------- */
 const tout=$('#tout'),tin=$('#tin');
@@ -465,13 +470,13 @@ const cb=c=>'<button type="button" class="cb" data-cmd="'+esc(c)+'">'+esc(c)+'</
 const goto=id=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
 const CM={
   help:()=>'available: '+['whoami','projects','run dalan','skills','cv','contact','neofetch','clear'].map(cb).join('  '),
-  whoami:()=>'Farhan Mahmud. Flutter and full-stack developer in Dhaka. App Developer at PulseTech Ltd, open to freelance work.',
+  whoami:()=>'Farhan Mahmud. Software engineer in Dhaka building mobile, web, POS and ERP systems. Software Engineer at PulseTech Ltd, open to freelance work.',
   projects:()=>P.map(p=>cb('run '+p.id)+'  <span class="m">'+esc(p.kind)+'</span>').join('\n'),
   skills:()=>{goto('deps');return 'flutter dart getx provider riverpod firebase node express react typescript three.js sqlite mongodb turso stripe'},
   contact:()=>'email     <a href="mailto:mahmudkhanfarhan2001@gmail.com">mahmudkhanfarhan2001@gmail.com</a>\nwhatsapp  <a href="https://wa.me/8801856406497">+880 1856 406497</a>\nlinkedin  <a href="https://www.linkedin.com/in/farhan-mahmud2001">farhan-mahmud2001</a>\nfiverr    <a href="https://www.fiverr.com/farhan_mahmud26">farhan_mahmud26</a>',
-  cv:()=>'Farhan Mahmud CV (PDF): <a href="https://drive.google.com/uc?export=download&amp;id=1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe" target="_blank" rel="noopener">download</a> · <a href="https://drive.google.com/file/d/1P7BTNzKEtjrap4OWjuHJSA4HCH9w5eGe/view?usp=sharing" target="_blank" rel="noopener">view on Google Drive</a>',
+  cv:()=>'Farhan Mahmud CV (PDF): <a href="https://drive.google.com/uc?export=download&amp;id=14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE" target="_blank" rel="noopener">download</a> · <a href="https://drive.google.com/file/d/14Y9mSLR5RJtohrSb80TqROCIH2FWV6tE/view?usp=sharing" target="_blank" rel="noopener">view on Google Drive</a>',
   hire:()=>{$('#n1').focus();return 'Fill in the prompts above, then send --email or send --whatsapp.'},
-  neofetch:()=>'<span class="r">███████ ███    ███\n██      ████  ████\n█████   ██ ████ ██\n██      ██  ██  ██\n██      ██      ██</span>\n<span class="g">farhan</span>@dhaka\nrole     App Developer @ PulseTech Ltd\nshell    Flutter, Dart, Node.js, React\npackages 15+ apps and business systems\naward    MillionX 2025, EdTech champion\nstatus   open to freelance work',
+  neofetch:()=>'<span class="r">███████ ███    ███\n██      ████  ████\n█████   ██ ████ ██\n██      ██  ██  ██\n██      ██      ██</span>\n<span class="g">farhan</span>@dhaka\nrole     Software Engineer @ PulseTech Ltd\nbased    Dhaka, Bangladesh\nstack    Flutter, Dart, Node.js, React, TypeScript\npackages 15+ apps and business systems\naward    MillionX 2025, EdTech champion\nstatus   open to freelance work',
   clear:()=>{tout.innerHTML='';return ''},
   date:()=>new Date().toString(),
 };
